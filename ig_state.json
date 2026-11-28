@@ -394,6 +394,10 @@
     "posted_at": "2026-11-27T23:39:36+00:00",
     "publish_started_at": "2026-11-27T23:39:31.430085+00:00"
   },
+  "ig-nature-30-sterling-silver-bee-daisy-earrings": {
+    "attempts": 1,
+    "last_error": "MetaAPIError: publication did not complete; inspect the run"
+  },
   "ig-radiant-bloom-flower-necklace-1": {
     "attempts": 1,
     "media_id": "18094257821429016",
