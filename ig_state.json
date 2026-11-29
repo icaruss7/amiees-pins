@@ -399,8 +399,9 @@
     "attempts": 2,
     "container_id": "18055179434823348",
     "fingerprint": "5f526575cee0a71ade7e74c02eb58ff01b60d1d8551055293c24f716e55deee9",
-    "last_error": "MetaAPIError: publication did not complete; inspect the run",
-    "phase": "publishing",
+    "media_id": "18350848573255018",
+    "phase": "published",
+    "posted_at": "2026-11-29T07:52:39+00:00",
     "publish_started_at": "2026-11-29T07:52:30.830891+00:00"
   },
   "ig-radiant-bloom-flower-necklace-1": {
