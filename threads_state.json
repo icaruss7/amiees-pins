@@ -99,6 +99,12 @@
     "publish_started_at": "2026-11-13T19:38:06.034261+00:00",
     "thread_id": "17982130233135319"
   },
+  "threads-style-small-details-20261129": {
+    "attempts": 1,
+    "container_id": "17931109695431492",
+    "fingerprint": "c63c3edf76ecd477a2e823aeed2e0e51323500a40e5b5a9f2052e34a0d685001",
+    "phase": "ready"
+  },
   "threads-styling-mixed-metals-20261114": {
     "attempts": 1,
     "container_id": "17929120413431492",
