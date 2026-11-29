@@ -395,8 +395,12 @@
     "publish_started_at": "2026-11-27T23:39:31.430085+00:00"
   },
   "ig-nature-30-sterling-silver-bee-daisy-earrings": {
-    "attempts": 1,
-    "last_error": "MetaAPIError: publication did not complete; inspect the run"
+    "account_id": "17841454700426833",
+    "attempts": 2,
+    "container_id": "18055179434823348",
+    "fingerprint": "5f526575cee0a71ade7e74c02eb58ff01b60d1d8551055293c24f716e55deee9",
+    "last_error": "MetaAPIError: publication did not complete; inspect the run",
+    "phase": "ready"
   },
   "ig-radiant-bloom-flower-necklace-1": {
     "attempts": 1,
