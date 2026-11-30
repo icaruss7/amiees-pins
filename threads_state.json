@@ -29,6 +29,10 @@
     "publish_started_at": "2026-11-28T03:18:43.572921+00:00",
     "thread_id": "17954000739345809"
   },
+  "threads-crystal-blossom-set-20261130": {
+    "attempts": 1,
+    "last_error": "ThreadsAPIError: publication did not complete; inspect the run"
+  },
   "threads-gifting-personality-20261117": {
     "attempts": 1,
     "container_id": "17929633380431492",
