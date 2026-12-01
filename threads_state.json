@@ -30,8 +30,11 @@
     "thread_id": "17954000739345809"
   },
   "threads-crystal-blossom-set-20261130": {
-    "attempts": 1,
-    "last_error": "ThreadsAPIError: publication did not complete; inspect the run"
+    "attempts": 2,
+    "container_id": "17931350475431492",
+    "fingerprint": "e679c6a28670961be6e8cc47d8fbfabc8697896061d294e6d843d40a678268a6",
+    "last_error": "ThreadsAPIError: publication did not complete; inspect the run",
+    "phase": "ready"
   },
   "threads-gifting-personality-20261117": {
     "attempts": 1,
