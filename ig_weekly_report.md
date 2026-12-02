@@ -1,6 +1,6 @@
 # Amiees Instagram Weekly Learning Report
 
-_Generated 2026-12-01T04:46:27+00:00_
+_Generated 2026-12-02T12:33:47+00:00_
 
 ## Snapshot
 
@@ -10,7 +10,7 @@ _Generated 2026-12-01T04:46:27+00:00_
 - Median reach/views per tracked post: **8**
 - Average share rate: **0.32%**
 - Average save rate: **0.03%**
-- Average interaction rate: **42.34%**
+- Average interaction rate: **42.08%**
 
 ## Strongest posts
 
@@ -23,16 +23,16 @@ _Generated 2026-12-01T04:46:27+00:00_
 ## Current patterns
 
 ### Series
-- **nature** (n=30): avg reach 8, share rate 0.48%, save rate 0.00%, interaction rate 41.62%
+- **nature** (n=30): avg reach 8, share rate 0.48%, save rate 0.00%, interaction rate 41.24%
 - **product** (n=14): avg reach 13, share rate 0.00%, save rate 0.09%, interaction rate 43.89%
 
 ### Format
-- **FEED** (n=42): avg reach 8, share rate 0.34%, save rate 0.00%, interaction rate 43.77%
+- **FEED** (n=42): avg reach 8, share rate 0.34%, save rate 0.00%, interaction rate 43.50%
 - **REELS** (n=2): avg reach 50, share rate 0.00%, save rate 0.62%, interaction rate 12.38%
 
 ### Weekday
 - **Friday** (n=9): avg reach 9, share rate 0.00%, save rate 0.00%, interaction rate 39.27%
-- **Monday** (n=7): avg reach 8, share rate 0.00%, save rate 0.00%, interaction rate 40.98%
+- **Monday** (n=7): avg reach 8, share rate 0.00%, save rate 0.00%, interaction rate 39.34%
 - **Saturday** (n=4): avg reach 10, share rate 0.00%, save rate 0.00%, interaction rate 49.14%
 - **Sunday** (n=6): avg reach 8, share rate 0.00%, save rate 0.00%, interaction rate 50.38%
 - **Thursday** (n=7): avg reach 19, share rate 2.04%, save rate 0.18%, interaction rate 39.02%
@@ -42,6 +42,6 @@ _Generated 2026-12-01T04:46:27+00:00_
 ## Recommended next tests
 
 - Create follow-up variants around the strongest current winners: lucky-ladybug-gold-huggie-earrings, daisy-ring, bee-honeycomb-mismatched-earrings.
-- FEED is the strongest format with enough samples by interaction rate (43.77%); give it a larger share of the next test batch.
+- FEED is the strongest format with enough samples by interaction rate (43.50%); give it a larger share of the next test batch.
 - Thursday currently has the strongest share rate among weekdays with at least two posts (2.04%). Treat this as provisional until the sample grows.
 - Share rate is below 0.5%; test stronger send-worthy hooks such as 'send this to the friend who would wear #2' or identity/gift framing.
