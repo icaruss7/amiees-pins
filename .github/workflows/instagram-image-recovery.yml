@@ -1,0 +1,83 @@
+name: Verify Instagram recovery images
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/instagram-image-recovery.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    if: github.repository == 'icaruss7/amiees-pins'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check prior posts and prepare unpublished image containers
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          RECOVERY_COMMIT: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import csv
+          import os
+
+          import ig_publish as ig
+
+          candidates = {
+              "ig-nature-20-panda-earrings": "nature-panda-earrings.jpg",
+              "ig-nature-32-silver-feather-drop-earrings": "nature-silver-feather-drop-earrings.jpg",
+          }
+          base = "https://raw.githubusercontent.com/icaruss7/amiees-pins/"
+          prefix = base + os.environ["RECOVERY_COMMIT"] + "/ig-image-media/"
+
+          def normalized(caption):
+              return " ".join(caption.split())
+
+          def preflight():
+              if not ig.TOKEN:
+                  raise RuntimeError("Instagram credential is unavailable")
+              account, username = ig.find_ig_user()
+              if username.casefold() != "amiees.com_":
+                  raise RuntimeError("Connected Instagram account did not match Amiees")
+
+              with open("ig_queue.csv", encoding="utf-8-sig", newline="") as file:
+                  rows = {row["post_id"]: row for row in csv.DictReader(file)}
+              captions = {normalized(rows[post_id]["caption"]): post_id for post_id in candidates}
+              params = {"fields": "caption,timestamp", "limit": 100, "since": "2026-11-15"}
+              inspected = 0
+              for _ in range(10):
+                  page = ig.call("GET", f"{account}/media", **params)
+                  for media in page["data"]:
+                      inspected += 1
+                      matched = captions.get(normalized(media.get("caption") or ""))
+                      if matched:
+                          raise RuntimeError(f"An Instagram post already matches {matched}")
+                  paging = page.get("paging", {})
+                  if not paging.get("next"):
+                      break
+                  cursor = paging.get("cursors", {}).get("after")
+                  if not cursor or cursor == params.get("after"):
+                      raise RuntimeError("Instagram media pagination did not advance")
+                  params["after"] = cursor
+              else:
+                  raise RuntimeError("Prior-post check did not finish")
+              print(f"Checked {inspected} recent Instagram posts for duplicate captions")
+
+              for post_id, image_name in candidates.items():
+                  url = prefix + image_name
+                  container = ig.call("POST", f"{account}/media", image_url=url,
+                                      caption=rows[post_id]["caption"])["id"]
+                  if ig.wait_ready(container, post_id) != "FINISHED":
+                      raise RuntimeError(f"{post_id}: container did not finish normally")
+                  print(f"{post_id}: image container FINISHED, unpublished")
+
+          try:
+              preflight()
+          except Exception as error:
+              raise SystemExit(ig.error_detail(error)) from None
+          PY
