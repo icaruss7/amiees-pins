@@ -93,8 +93,10 @@
     "attempts": 1,
     "container_id": "17931593181431492",
     "fingerprint": "618936220188fadceeb581cd623ab284bb6e297747bc25001f121c6b4680ab18",
-    "phase": "publishing",
-    "publish_started_at": "2026-12-03T17:16:06.790223+00:00"
+    "phase": "published",
+    "posted_at": "2026-12-03T17:16:10+00:00",
+    "publish_started_at": "2026-12-03T17:16:06.790223+00:00",
+    "thread_id": "18053585687820990"
   },
   "threads-question-signature-motif-20261111": {
     "attempts": 1,
