@@ -295,6 +295,13 @@
     "attempts": 3,
     "last_error": "MetaAPIError: publication did not complete; inspect the run"
   },
+  "ig-nature-20-panda-earrings-media-recovery": {
+    "account_id": "17841454700426833",
+    "attempts": 1,
+    "container_id": "18055730603823348",
+    "fingerprint": "b1057a2890ca12cef5dd2b2d26799f5cdc81073afb8bc08361b9189dfaedc48e",
+    "phase": "ready"
+  },
   "ig-nature-21-raindrop-earrings": {
     "account_id": "17841454700426833",
     "attempts": 1,
