@@ -35,6 +35,13 @@
     "publish_started_at": "2026-11-27T23:44:40.127900+00:00",
     "transport": "buffer"
   },
+  "x-crystal-blossom-set-20261130": {
+    "attempts": 1,
+    "fingerprint": "dfae3baa9275948441751740e2145589aadb6ccb5a64efdf3b4b77ffa47bd8ef",
+    "phase": "publishing",
+    "publish_started_at": "2026-12-04T22:45:00.142076+00:00",
+    "transport": "buffer"
+  },
   "x-gifting-personality-20261117": {
     "attempts": 1,
     "buffer_post_id": "6afcfd4cbb12698d158a557c",
