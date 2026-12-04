@@ -33,7 +33,8 @@
     "attempts": 1,
     "container_id": "17931661605431492",
     "fingerprint": "c45ca7cef45a29cd261b1a10fec46f6a4445d5032f7688c3412ca8afecba3ae6",
-    "phase": "ready"
+    "phase": "publishing",
+    "publish_started_at": "2026-12-04T09:39:03.107087+00:00"
   },
   "threads-crystal-blossom-set-20261130": {
     "attempts": 2,
