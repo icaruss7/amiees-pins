@@ -97,8 +97,11 @@
   },
   "x-style-small-details-20261129": {
     "attempts": 1,
+    "buffer_post_id": "6b12468187adb08dd0c60877",
     "fingerprint": "2a65e4a70e814566ab53c9a2157317f9f32809c28c0f51944b68f97c3573b2e6",
-    "phase": "publishing",
+    "permalink": "https://twitter.com/AmieesShop/status/2128713445113528414",
+    "phase": "published",
+    "posted_at": "2026-12-04T04:50:10+00:00",
     "publish_started_at": "2026-12-04T04:50:07.522727+00:00",
     "transport": "buffer"
   },
