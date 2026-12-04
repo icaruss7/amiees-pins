@@ -95,6 +95,13 @@
     "publish_started_at": "2026-11-13T02:09:48.651683+00:00",
     "transport": "buffer"
   },
+  "x-style-small-details-20261129": {
+    "attempts": 1,
+    "fingerprint": "2a65e4a70e814566ab53c9a2157317f9f32809c28c0f51944b68f97c3573b2e6",
+    "phase": "publishing",
+    "publish_started_at": "2026-12-04T04:50:07.522727+00:00",
+    "transport": "buffer"
+  },
   "x-styling-mixed-metals-20261114": {
     "attempts": 1,
     "buffer_post_id": "6af8a8af76c23bf1c732fade",
