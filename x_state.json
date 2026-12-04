@@ -37,8 +37,11 @@
   },
   "x-crystal-blossom-set-20261130": {
     "attempts": 1,
+    "buffer_post_id": "6b13426e7dfe7571aa06de69",
     "fingerprint": "dfae3baa9275948441751740e2145589aadb6ccb5a64efdf3b4b77ffa47bd8ef",
-    "phase": "publishing",
+    "permalink": "https://twitter.com/AmieesShop/status/2128983952400466231",
+    "phase": "published",
+    "posted_at": "2026-12-04T22:45:04+00:00",
     "publish_started_at": "2026-12-04T22:45:00.142076+00:00",
     "transport": "buffer"
   },
