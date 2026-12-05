@@ -49,6 +49,12 @@
     "publish_started_at": "2026-12-01T15:59:51.772143+00:00",
     "thread_id": "18458003818120820"
   },
+  "threads-gifting-clue-20261205": {
+    "attempts": 1,
+    "container_id": "17931840186431492",
+    "fingerprint": "471fa1e9bb99d5c515d394ff965af95e479c00497ec4088379e436d7428df4c6",
+    "phase": "ready"
+  },
   "threads-gifting-personality-20261117": {
     "attempts": 1,
     "container_id": "17929633380431492",
