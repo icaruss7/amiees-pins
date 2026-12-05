@@ -431,6 +431,13 @@
     "attempts": 2,
     "last_error": "MetaAPIError: publication did not complete; inspect the run"
   },
+  "ig-nature-32-silver-feather-drop-earrings-media-recovery": {
+    "account_id": "17841454700426833",
+    "attempts": 1,
+    "container_id": "18055852511823348",
+    "fingerprint": "ce3b15bc6d8fbef5854d56cbc81b8c176a77e6f1c2f7789599e21f72be75f660",
+    "phase": "ready"
+  },
   "ig-radiant-bloom-flower-necklace-1": {
     "attempts": 1,
     "media_id": "18094257821429016",
