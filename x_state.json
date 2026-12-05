@@ -85,6 +85,13 @@
     "publish_started_at": "2026-11-26T17:21:08.233796+00:00",
     "transport": "buffer"
   },
+  "x-question-jewelry-type-20261202": {
+    "attempts": 1,
+    "fingerprint": "0025b562deaff8d6d89fc034fb8b89f1f17abea1fff0bdddea46a539bfb7c4d6",
+    "phase": "publishing",
+    "publish_started_at": "2026-12-05T18:26:16.943241+00:00",
+    "transport": "buffer"
+  },
   "x-question-signature-motif-20261111": {
     "attempts": 1,
     "buffer_post_id": "6af4c78eceae26a3a50d0acf",
