@@ -87,8 +87,11 @@
   },
   "x-question-jewelry-type-20261202": {
     "attempts": 1,
+    "buffer_post_id": "6b14574a1835e1e9e9d3f00c",
     "fingerprint": "0025b562deaff8d6d89fc034fb8b89f1f17abea1fff0bdddea46a539bfb7c4d6",
-    "phase": "publishing",
+    "permalink": "https://twitter.com/AmieesShop/status/2129281225286160616",
+    "phase": "published",
+    "posted_at": "2026-12-05T18:26:19+00:00",
     "publish_started_at": "2026-12-05T18:26:16.943241+00:00",
     "transport": "buffer"
   },
