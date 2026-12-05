@@ -53,8 +53,10 @@
     "attempts": 1,
     "container_id": "17931840186431492",
     "fingerprint": "471fa1e9bb99d5c515d394ff965af95e479c00497ec4088379e436d7428df4c6",
-    "phase": "publishing",
-    "publish_started_at": "2026-12-05T20:25:47.539839+00:00"
+    "phase": "published",
+    "posted_at": "2026-12-05T20:25:53+00:00",
+    "publish_started_at": "2026-12-05T20:25:47.539839+00:00",
+    "thread_id": "18001826154023895"
   },
   "threads-gifting-personality-20261117": {
     "attempts": 1,
