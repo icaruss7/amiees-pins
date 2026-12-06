@@ -5,7 +5,7 @@
     <link>https://amiees.com</link>
     <description>Nature inspired jewelry from Amiees.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:16:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:21:20 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Jewelry Gift Set | Botanical Jewelry</title>
@@ -717,6 +717,15 @@
       <pubDate>Sat, 05 Dec 2026 17:00:00 +0000</pubDate>
       <enclosure url="https://cdn.shopify.com/s/files/1/0677/3201/3371/files/nature-crystal-blossom-jewelry-set.jpg" length="0" type="image/jpeg"/>
       <media:content url="https://cdn.shopify.com/s/files/1/0677/3201/3371/files/nature-crystal-blossom-jewelry-set.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Radiant Bloom Flower Earrings | Nature Inspired Jewelry</title>
+      <link>https://amiees.com/products/radiant-bloom-flower-earrings?utm_source=pinterest&amp;utm_medium=organic&amp;utm_campaign=nature_series&amp;utm_content=amiees-nature-42-radiant-bloom-flower-earrings</link>
+      <description>Daisies grow on every continent except Antarctica. Radiant Bloom Flower Earrings: crystal petals around a textured gold center. Shop the Radiant Bloom Flower Earrings at amiees.com.</description>
+      <guid isPermaLink="false">amiees-nature-42-radiant-bloom-flower-earrings</guid>
+      <pubDate>Sun, 06 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://cdn.shopify.com/s/files/1/0677/3201/3371/files/nature-radiant-bloom-flower-earrings.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://cdn.shopify.com/s/files/1/0677/3201/3371/files/nature-radiant-bloom-flower-earrings.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
