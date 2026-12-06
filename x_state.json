@@ -35,6 +35,13 @@
     "publish_started_at": "2026-11-27T23:44:40.127900+00:00",
     "transport": "buffer"
   },
+  "x-celestial-huggies-20261203": {
+    "attempts": 1,
+    "fingerprint": "cd5d9d5a6ca3ac15fcfa3b77077e13bf6f16ade756a525927ac3259890c55897",
+    "phase": "publishing",
+    "publish_started_at": "2026-12-06T18:18:01.527310+00:00",
+    "transport": "buffer"
+  },
   "x-crystal-blossom-set-20261130": {
     "attempts": 1,
     "buffer_post_id": "6b13426e7dfe7571aa06de69",
