@@ -37,8 +37,11 @@
   },
   "x-celestial-huggies-20261203": {
     "attempts": 1,
+    "buffer_post_id": "6b15a6dcd2f760b733921360",
     "fingerprint": "cd5d9d5a6ca3ac15fcfa3b77077e13bf6f16ade756a525927ac3259890c55897",
-    "phase": "publishing",
+    "permalink": "https://twitter.com/AmieesShop/status/2129641541064950174",
+    "phase": "published",
+    "posted_at": "2026-12-06T18:18:06+00:00",
     "publish_started_at": "2026-12-06T18:18:01.527310+00:00",
     "transport": "buffer"
   },
