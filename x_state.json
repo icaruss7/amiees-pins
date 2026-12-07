@@ -55,6 +55,13 @@
     "publish_started_at": "2026-12-04T22:45:00.142076+00:00",
     "transport": "buffer"
   },
+  "x-gifting-clue-20261205": {
+    "attempts": 1,
+    "fingerprint": "8b610ed3107665498b0d4d089dc23a077ee8100a60a1fd6f16933df40d7effad",
+    "phase": "publishing",
+    "publish_started_at": "2026-12-07T23:19:44.459135+00:00",
+    "transport": "buffer"
+  },
   "x-gifting-personality-20261117": {
     "attempts": 1,
     "buffer_post_id": "6afcfd4cbb12698d158a557c",
