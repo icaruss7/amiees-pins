@@ -49,6 +49,12 @@
     "publish_started_at": "2026-12-01T15:59:51.772143+00:00",
     "thread_id": "18458003818120820"
   },
+  "threads-dolphin-ring-20261206": {
+    "attempts": 1,
+    "container_id": "17931987960431492",
+    "fingerprint": "2e9e2f9a43d527fd23cf8983142ace5d6585349c53bc27f72dce461690467e97",
+    "phase": "ready"
+  },
   "threads-gifting-clue-20261205": {
     "attempts": 1,
     "container_id": "17931840186431492",
