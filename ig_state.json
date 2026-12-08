@@ -464,6 +464,10 @@
     "posted_at": "2026-12-07T08:49:11+00:00",
     "publish_started_at": "2026-12-07T08:49:07.417819+00:00"
   },
+  "ig-nature-35-star-kitty-earrings": {
+    "attempts": 1,
+    "last_error": "MetaAPIError: publication did not complete; inspect the run"
+  },
   "ig-radiant-bloom-flower-necklace-1": {
     "attempts": 1,
     "media_id": "18094257821429016",
