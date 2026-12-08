@@ -183,8 +183,10 @@
     "attempts": 1,
     "container_id": "17932226562431492",
     "fingerprint": "f87b2f587dfacfd90be2d37adbcd27200c6a7eeff3fb5bf66651075eefb264bc",
-    "phase": "publishing",
-    "publish_started_at": "2026-12-08T18:15:08.679427+00:00"
+    "phase": "published",
+    "posted_at": "2026-12-08T18:15:13+00:00",
+    "publish_started_at": "2026-12-08T18:15:08.679427+00:00",
+    "thread_id": "18613949941067155"
   },
   "threads-sun-moon-layered-20261121": {
     "attempts": 1,
