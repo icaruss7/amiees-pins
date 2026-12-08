@@ -179,6 +179,12 @@
     "publish_started_at": "2026-11-24T02:10:38.568845+00:00",
     "thread_id": "18438779101147777"
   },
+  "threads-styling-one-or-stack-20261208": {
+    "attempts": 1,
+    "container_id": "17932226562431492",
+    "fingerprint": "f87b2f587dfacfd90be2d37adbcd27200c6a7eeff3fb5bf66651075eefb264bc",
+    "phase": "ready"
+  },
   "threads-sun-moon-layered-20261121": {
     "attempts": 1,
     "container_id": "17930139924431492",
