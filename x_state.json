@@ -55,6 +55,13 @@
     "publish_started_at": "2026-12-04T22:45:00.142076+00:00",
     "transport": "buffer"
   },
+  "x-dolphin-ring-20261206": {
+    "attempts": 1,
+    "fingerprint": "aece97086ba827db653753a31a76a569efed3acbb489a6ac27af8011fdecc90f",
+    "phase": "publishing",
+    "publish_started_at": "2026-12-08T23:47:54.139446+00:00",
+    "transport": "buffer"
+  },
   "x-gifting-clue-20261205": {
     "attempts": 1,
     "buffer_post_id": "6b173f12afc3b83522d2d805",
