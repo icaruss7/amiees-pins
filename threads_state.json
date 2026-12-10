@@ -33,7 +33,8 @@
     "attempts": 1,
     "container_id": "17932420359431492",
     "fingerprint": "16dc43cc49af1d4ceef1ed11e68226a94bec7d008a1e997967f0327de8da5f2a",
-    "phase": "ready"
+    "phase": "publishing",
+    "publish_started_at": "2026-12-10T09:31:53.108481+00:00"
   },
   "threads-celestial-huggies-20261203": {
     "attempts": 1,
