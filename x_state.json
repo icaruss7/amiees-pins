@@ -177,8 +177,11 @@
   },
   "x-styling-one-or-stack-20261208": {
     "attempts": 1,
+    "buffer_post_id": "6b1a1fde563a660e2797528e",
     "fingerprint": "bc3ea1dc27f442b63648a92d9921cfd8b8624a0ead31532c6650dcb0b2caa318",
-    "phase": "publishing",
+    "permalink": "https://twitter.com/AmieesShop/status/2130870981149225126",
+    "phase": "published",
+    "posted_at": "2026-12-10T03:43:27+00:00",
     "publish_started_at": "2026-12-10T03:43:24.450719+00:00",
     "transport": "buffer"
   },
