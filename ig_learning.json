@@ -1,30 +1,30 @@
 {
  "account": {
-  "follower_delta_since_tracking_started": 1,
-  "followers": 32
+  "follower_delta_since_tracking_started": 2,
+  "followers": 33
  },
  "benchmarks": {
-  "avg_interaction_rate": 0.4430250625,
-  "avg_save_rate": 0.0002572083333333333,
-  "avg_share_rate": 0.0029761875,
+  "avg_interaction_rate": 0.41836249999999997,
+  "avg_save_rate": 0.00024692,
+  "avg_share_rate": 0.00285714,
   "median_reach_or_views": 8.0
  },
  "data_notes": {
-  "collected_at": "2026-12-09T00:48:09+00:00",
+  "collected_at": "2026-12-10T05:04:45+00:00",
   "insights_permission_notes": [],
-  "posts_collected": 49,
+  "posts_collected": 50,
   "posts_skipped": 0
  },
- "generated_at": "2026-12-09T00:49:34+00:00",
+ "generated_at": "2026-12-10T05:06:12+00:00",
  "groups": {
   "format": {
    "FEED": {
-    "avg_interaction_rate": 0.45690521739130435,
-    "avg_reach": 7.76595744680851,
+    "avg_interaction_rate": 0.43063670833333334,
+    "avg_reach": 7.916666666666667,
     "avg_save_rate": 0.0,
-    "avg_share_rate": 0.0031055869565217394,
-    "avg_views": 17.340425531914892,
-    "n": 47
+    "avg_share_rate": 0.0029761875,
+    "avg_views": 17.3125,
+    "n": 48
    },
    "REELS": {
     "avg_interaction_rate": 0.12378149999999999,
@@ -60,12 +60,20 @@
     "avg_views": 19.5,
     "n": 2
    },
-   "04:00 UTC": {
-    "avg_interaction_rate": 0.8,
-    "avg_reach": 5.0,
+   "03:00 UTC": {
+    "avg_interaction_rate": 0.0,
+    "avg_reach": 1.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 7.0,
+    "avg_views": 1.0,
+    "n": 1
+   },
+   "04:00 UTC": {
+    "avg_interaction_rate": 0.666667,
+    "avg_reach": 6.0,
+    "avg_save_rate": 0.0,
+    "avg_share_rate": 0.0,
+    "avg_views": 8.0,
     "n": 1
    },
    "06:00 UTC": {
@@ -77,19 +85,19 @@
     "n": 2
    },
    "07:00 UTC": {
-    "avg_interaction_rate": 0.555556,
-    "avg_reach": 9.0,
+    "avg_interaction_rate": 0.5,
+    "avg_reach": 10.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 18.0,
+    "avg_views": 19.0,
     "n": 1
    },
    "08:00 UTC": {
-    "avg_interaction_rate": 0.375,
-    "avg_reach": 5.666666666666667,
+    "avg_interaction_rate": 0.3161376666666667,
+    "avg_reach": 6.666666666666667,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 8.666666666666666,
+    "avg_views": 9.666666666666666,
     "n": 3
    },
    "09:00 UTC": {
@@ -109,11 +117,11 @@
     "n": 1
    },
    "11:00 UTC": {
-    "avg_interaction_rate": 0.355263,
-    "avg_reach": 13.5,
+    "avg_interaction_rate": 0.327485,
+    "avg_reach": 14.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 20.5,
+    "avg_views": 21.0,
     "n": 2
    },
    "12:00 UTC": {
@@ -125,11 +133,11 @@
     "n": 1
    },
    "14:00 UTC": {
-    "avg_interaction_rate": 0.444444,
-    "avg_reach": 9.0,
+    "avg_interaction_rate": 0.4,
+    "avg_reach": 10.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 16.0,
+    "avg_views": 17.0,
     "n": 1
    },
    "16:00 UTC": {
@@ -149,19 +157,19 @@
     "n": 5
    },
    "18:00 UTC": {
-    "avg_interaction_rate": 0.5,
-    "avg_reach": 7.5,
+    "avg_interaction_rate": 0.48181799999999997,
+    "avg_reach": 8.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 17.0,
+    "avg_views": 17.5,
     "n": 2
    },
    "19:00 UTC": {
-    "avg_interaction_rate": 0.4253401428571429,
-    "avg_reach": 8.571428571428571,
+    "avg_interaction_rate": 0.41938771428571425,
+    "avg_reach": 8.714285714285714,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 18.428571428571427,
+    "avg_views": 18.571428571428573,
     "n": 7
    },
    "20:00 UTC": {
@@ -189,22 +197,22 @@
     "n": 1
    },
    "23:00 UTC": {
-    "avg_interaction_rate": 0.428571,
-    "avg_reach": 3.5,
+    "avg_interaction_rate": 0.3125,
+    "avg_reach": 6.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 6.0,
+    "avg_views": 9.0,
     "n": 2
    }
   },
   "series": {
    "nature": {
-    "avg_interaction_rate": 0.4447415,
-    "avg_reach": 8.057142857142857,
+    "avg_interaction_rate": 0.41039258333333334,
+    "avg_reach": 8.25,
     "avg_save_rate": 0.0,
-    "avg_share_rate": 0.004201676470588236,
-    "avg_views": 16.542857142857144,
-    "n": 35
+    "avg_share_rate": 0.00396825,
+    "avg_views": 16.52777777777778,
+    "n": 36
    },
    "product": {
     "avg_interaction_rate": 0.43885657142857143,
@@ -217,51 +225,51 @@
   },
   "weekday": {
    "Friday": {
-    "avg_interaction_rate": 0.4563303,
-    "avg_reach": 8.7,
-    "avg_save_rate": 0.0,
-    "avg_share_rate": 0.0,
-    "avg_views": 18.6,
-    "n": 10
-   },
-   "Monday": {
-    "avg_interaction_rate": 0.414682375,
-    "avg_reach": 7.75,
-    "avg_save_rate": 0.0,
-    "avg_share_rate": 0.0,
-    "avg_views": 15.375,
-    "n": 8
-   },
-   "Saturday": {
-    "avg_interaction_rate": 0.42646480000000003,
+    "avg_interaction_rate": 0.4334732,
     "avg_reach": 9.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 18.4,
+    "avg_views": 18.9,
+    "n": 10
+   },
+   "Monday": {
+    "avg_interaction_rate": 0.39871025,
+    "avg_reach": 8.0,
+    "avg_save_rate": 0.0,
+    "avg_share_rate": 0.0,
+    "avg_views": 15.625,
+    "n": 8
+   },
+   "Saturday": {
+    "avg_interaction_rate": 0.41443,
+    "avg_reach": 9.4,
+    "avg_save_rate": 0.0,
+    "avg_share_rate": 0.0,
+    "avg_views": 18.8,
     "n": 5
    },
    "Sunday": {
-    "avg_interaction_rate": 0.5392291428571429,
-    "avg_reach": 7.857142857142857,
+    "avg_interaction_rate": 0.5213720000000001,
+    "avg_reach": 8.142857142857142,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 19.285714285714285,
+    "avg_views": 19.571428571428573,
     "n": 7
    },
    "Thursday": {
-    "avg_interaction_rate": 0.3981481428571429,
-    "avg_reach": 19.0,
-    "avg_save_rate": 0.0017637142857142856,
-    "avg_share_rate": 0.020408142857142857,
-    "avg_views": 29.714285714285715,
-    "n": 7
+    "avg_interaction_rate": 0.341435125,
+    "avg_reach": 16.875,
+    "avg_save_rate": 0.00154325,
+    "avg_share_rate": 0.017857125,
+    "avg_views": 26.25,
+    "n": 8
    },
    "Tuesday": {
-    "avg_interaction_rate": 0.5185186666666667,
-    "avg_reach": 6.25,
+    "avg_interaction_rate": 0.45138900000000004,
+    "avg_reach": 7.25,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 13.25,
+    "avg_views": 14.5,
     "n": 4
    },
    "Wednesday": {
@@ -275,12 +283,12 @@
   }
  },
  "recommendations": [
-  "Create follow-up variants around the strongest current winners: lucky-ladybug-gold-huggie-earrings, panda-earrings, daisy-ring.",
-  "FEED is the strongest format with enough samples by interaction rate (45.69%); give it a larger share of the next test batch.",
-  "Thursday currently has the strongest share rate among weekdays with at least two posts (2.04%). Treat this as provisional until the sample grows.",
+  "Create follow-up variants around the strongest current winners: lucky-ladybug-gold-huggie-earrings, daisy-ring, bee-honeycomb-mismatched-earrings.",
+  "FEED is the strongest format with enough samples by interaction rate (43.06%); give it a larger share of the next test batch.",
+  "Thursday currently has the strongest share rate among weekdays with at least two posts (1.79%). Treat this as provisional until the sample grows.",
   "Share rate is below 0.5%; test stronger send-worthy hooks such as 'send this to the friend who would wear #2' or identity/gift framing."
  ],
- "sample_size": 49,
+ "sample_size": 50,
  "top_posts": [
   {
    "interaction_rate": 0.714286,
@@ -292,17 +300,6 @@
    "score": 0.279464,
    "share_rate": 0.142857,
    "views": 13.0
-  },
-  {
-   "interaction_rate": 0.8,
-   "permalink": "https://www.instagram.com/p/Dgg356wIOfa/",
-   "post_id": "ig-nature-20-panda-earrings-media-recovery",
-   "product": "panda-earrings",
-   "reach": 5.0,
-   "save_rate": 0.0,
-   "score": 0.23125,
-   "share_rate": 0.0,
-   "views": 7.0
   },
   {
    "interaction_rate": 0.625,
@@ -327,15 +324,26 @@
    "views": 29.0
   },
   {
-   "interaction_rate": 0.625,
-   "permalink": "https://www.instagram.com/p/DgmYBhBmvUS/",
-   "post_id": "ig-nature-33-sun-moon-layered-necklace",
-   "product": "sun-moon-layered-necklace",
-   "reach": 8.0,
+   "interaction_rate": 0.666667,
+   "permalink": "https://www.instagram.com/p/DepmLzNIOJ3/",
+   "post_id": "ig-crystal-blossom-jewelry-set-1",
+   "product": "crystal-blossom-jewelry-set",
+   "reach": 6.0,
    "save_rate": 0.0,
-   "score": 0.20625,
+   "score": 0.204167,
    "share_rate": 0.0,
-   "views": 14.0
+   "views": 19.0
+  },
+  {
+   "interaction_rate": 0.666667,
+   "permalink": "https://www.instagram.com/p/Dgg356wIOfa/",
+   "post_id": "ig-nature-20-panda-earrings-media-recovery",
+   "product": "panda-earrings",
+   "reach": 6.0,
+   "save_rate": 0.0,
+   "score": 0.204167,
+   "share_rate": 0.0,
+   "views": 8.0
   }
  ]
 }
