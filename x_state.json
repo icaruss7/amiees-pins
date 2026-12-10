@@ -37,8 +37,11 @@
   },
   "x-cat-lover-set-20261209": {
     "attempts": 1,
+    "buffer_post_id": "6b1b37305731822981845a17",
     "fingerprint": "c5a17b808e8d6a882236f5bf18db4b091c0081b4d6bb0ad28f6b7b824617e7cd",
-    "phase": "publishing",
+    "permalink": "https://twitter.com/AmieesShop/status/2131170907208958420",
+    "phase": "published",
+    "posted_at": "2026-12-10T23:35:14+00:00",
     "publish_started_at": "2026-12-10T23:35:10.071985+00:00",
     "transport": "buffer"
   },
