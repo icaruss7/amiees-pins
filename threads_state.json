@@ -29,6 +29,12 @@
     "publish_started_at": "2026-11-28T03:18:43.572921+00:00",
     "thread_id": "17954000739345809"
   },
+  "threads-cat-lover-set-20261209": {
+    "attempts": 1,
+    "container_id": "17932420359431492",
+    "fingerprint": "16dc43cc49af1d4ceef1ed11e68226a94bec7d008a1e997967f0327de8da5f2a",
+    "phase": "ready"
+  },
   "threads-celestial-huggies-20261203": {
     "attempts": 1,
     "container_id": "17931661605431492",
