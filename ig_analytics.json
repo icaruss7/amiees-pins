@@ -343,12 +343,20 @@
    "id": "17841454700426833",
    "media_count": 121,
    "username": "amiees.com_"
+  },
+  {
+   "collected_at": "2026-12-13T05:38:42+00:00",
+   "followers_count": 32,
+   "follows_count": 5,
+   "id": "17841454700426833",
+   "media_count": 122,
+   "username": "amiees.com_"
   }
  ],
  "last_run": {
-  "collected_at": "2026-12-12T07:06:12+00:00",
+  "collected_at": "2026-12-13T05:38:42+00:00",
   "insights_permission_notes": [],
-  "posts_collected": 51,
+  "posts_collected": 52,
   "posts_skipped": 0
  },
  "posts": {
@@ -1323,6 +1331,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.6,
+      "like_rate": 0.6,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.2,
+      "profile_visits": 1,
+      "reach": 5,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 12
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -2370,6 +2401,29 @@
       "total_interactions": 4,
       "views": 30
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.111111,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.444444,
+      "like_rate": 0.333333,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.222222,
+      "profile_visits": 2,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 30
+     }
     }
    ],
    "latest": {
@@ -3377,6 +3431,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.333333,
+      "like_rate": 0.333333,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 6,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 19
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -4424,6 +4501,29 @@
       "total_interactions": 4,
       "views": 23
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.142857,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.571429,
+      "like_rate": 0.428571,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 23
+     }
     }
    ],
    "latest": {
@@ -5431,6 +5531,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.428571,
+      "like_rate": 0.428571,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.142857,
+      "profile_visits": 1,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 18
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -6478,6 +6601,29 @@
       "total_interactions": 4,
       "views": 19
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.166667,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.666667,
+      "like_rate": 0.5,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 6,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 19
+     }
     }
    ],
    "latest": {
@@ -7485,6 +7631,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 6,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 14
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -8532,6 +8701,29 @@
       "total_interactions": 4,
       "views": 22
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 22
+     }
     }
    ],
    "latest": {
@@ -9269,6 +9461,27 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.052632,
+      "comments": 1,
+      "ig_reels_avg_watch_time": 4793,
+      "ig_reels_video_view_total_time": 100661,
+      "interaction_rate": 0.210526,
+      "like_rate": 0.157895,
+      "likes": 3,
+      "reach": 19,
+      "reels_skip_rate": 61.9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 27
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.052632,
       "comments": 1,
@@ -10052,6 +10265,27 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 2640,
+      "ig_reels_video_view_total_time": 213915,
+      "interaction_rate": 0.037037,
+      "like_rate": 0.024691,
+      "likes": 2,
+      "reach": 81,
+      "reels_skip_rate": 76.5,
+      "reposts": 0,
+      "save_rate": 0.012346,
+      "saved": 1,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 95
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -11104,6 +11338,29 @@
       "total_interactions": 5,
       "views": 14
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.125,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.625,
+      "like_rate": 0.5,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 14
+     }
     }
    ],
    "latest": {
@@ -12131,6 +12388,29 @@
       "total_interactions": 3,
       "views": 17
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.428571,
+      "like_rate": 0.428571,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.142857,
+      "profile_visits": 1,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 17
+     }
     }
    ],
    "latest": {
@@ -13135,6 +13415,29 @@
       "total_interactions": 2,
       "views": 15
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.25,
+      "like_rate": 0.25,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.25,
+      "profile_visits": 2,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 15
+     }
     }
    ],
    "latest": {
@@ -14116,6 +14419,29 @@
       "total_interactions": 4,
       "views": 24
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.4,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 24
+     }
     }
    ],
    "latest": {
@@ -15074,6 +15400,29 @@
       "total_interactions": 5,
       "views": 22
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.090909,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.454545,
+      "like_rate": 0.363636,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 11,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 22
+     }
     }
    ],
    "latest": {
@@ -16009,6 +16358,29 @@
       "total_interactions": 5,
       "views": 29
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.125,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.625,
+      "like_rate": 0.5,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 29
+     }
     }
    ],
    "latest": {
@@ -16921,6 +17293,29 @@
       "total_interactions": 5,
       "views": 16
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.083333,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.416667,
+      "like_rate": 0.333333,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 12,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 16
+     }
     }
    ],
    "latest": {
@@ -17787,6 +18182,29 @@
       "total_interactions": 2,
       "views": 16
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.222222,
+      "like_rate": 0.222222,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 16
+     }
     }
    ],
    "latest": {
@@ -18630,6 +19048,29 @@
       "total_interactions": 5,
       "views": 13
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.142857,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.714286,
+      "like_rate": 0.428571,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.142857,
+      "shares": 1,
+      "total_interactions": 5,
+      "views": 13
+     }
     }
    ],
    "latest": {
@@ -19450,6 +19891,29 @@
       "total_interactions": 3,
       "views": 20
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.3,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 20
+     }
     }
    ],
    "latest": {
@@ -20247,6 +20711,29 @@
       "total_interactions": 5,
       "views": 14
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.111111,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.555556,
+      "like_rate": 0.444444,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 14
+     }
     }
    ],
    "latest": {
@@ -20978,6 +21465,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.285714,
+      "like_rate": 0.285714,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 13
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -21749,6 +22259,29 @@
       "total_interactions": 2,
       "views": 20
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.222222,
+      "like_rate": 0.222222,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 20
+     }
     }
    ],
    "latest": {
@@ -22454,6 +22987,29 @@
       "total_interactions": 2,
       "views": 21
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.2,
+      "like_rate": 0.2,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 21
+     }
     }
    ],
    "latest": {
@@ -23136,6 +23692,29 @@
       "total_interactions": 4,
       "views": 17
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.090909,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.363636,
+      "like_rate": 0.272727,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 11,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 17
+     }
     }
    ],
    "latest": {
@@ -23795,6 +24374,29 @@
       "total_interactions": 3,
       "views": 18
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.3,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 18
+     }
     }
    ],
    "latest": {
@@ -24404,6 +25006,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.076923,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.307692,
+      "like_rate": 0.230769,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 13,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 27
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.076923,
       "comments": 1,
@@ -25037,6 +25662,29 @@
       "total_interactions": 5,
       "views": 28
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.076923,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.384615,
+      "like_rate": 0.307692,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 13,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 28
+     }
     }
    ],
    "latest": {
@@ -25627,6 +26275,29 @@
       "total_interactions": 4,
       "views": 26
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 26
+     }
     }
    ],
    "latest": {
@@ -25829,6 +26500,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.111111,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.444444,
+      "like_rate": 0.333333,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 12
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.111111,
       "comments": 1,
@@ -26393,6 +27087,29 @@
       "total_interactions": 2,
       "views": 14
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.285714,
+      "like_rate": 0.285714,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 14
+     }
     }
    ],
    "latest": {
@@ -26914,6 +27631,29 @@
       "total_interactions": 4,
       "views": 23
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.111111,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.444444,
+      "like_rate": 0.333333,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 23
+     }
     }
    ],
    "latest": {
@@ -27412,6 +28152,29 @@
       "total_interactions": 3,
       "views": 24
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.333333,
+      "like_rate": 0.333333,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.222222,
+      "profile_visits": 2,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 24
+     }
     }
    ],
    "latest": {
@@ -27887,6 +28650,29 @@
       "total_interactions": 5,
       "views": 27
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.4,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 27
+     }
     }
    ],
    "latest": {
@@ -28296,6 +29082,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 19
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.1,
       "comments": 1,
@@ -28745,6 +29554,29 @@
       "total_interactions": 5,
       "views": 20
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.090909,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.454545,
+      "like_rate": 0.363636,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.090909,
+      "profile_visits": 1,
+      "reach": 11,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 20
+     }
     }
    ],
    "latest": {
@@ -29151,6 +29983,29 @@
       "total_interactions": 4,
       "views": 16
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 16
+     }
     }
    ],
    "latest": {
@@ -29534,6 +30389,29 @@
       "total_interactions": 5,
       "views": 20
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.090909,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.454545,
+      "like_rate": 0.363636,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 11,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 20
+     }
     }
    ],
    "latest": {
@@ -29871,6 +30749,29 @@
       "total_interactions": 3,
       "views": 16
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.3,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 16
+     }
     }
    ],
    "latest": {
@@ -30185,6 +31086,29 @@
       "total_interactions": 5,
       "views": 27
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.076923,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.384615,
+      "like_rate": 0.307692,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 13,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 27
+     }
     }
    ],
    "latest": {
@@ -30476,6 +31400,29 @@
       "total_interactions": 4,
       "views": 19
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.307692,
+      "like_rate": 0.307692,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 13,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 21
+     }
     }
    ],
    "latest": {
@@ -30483,20 +31430,20 @@
     "comments": 0,
     "follow_rate": 0.0,
     "follows": 0,
-    "interaction_rate": 0.333333,
-    "like_rate": 0.333333,
+    "interaction_rate": 0.307692,
+    "like_rate": 0.307692,
     "likes": 4,
     "profile_activity": 0,
     "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 12,
+    "reach": 13,
     "reposts": 0,
     "save_rate": 0.0,
     "saved": 0,
     "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 19
+    "views": 21
    },
    "media_id": "18046645166837145",
    "media_product_type": "FEED",
@@ -30655,6 +31602,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.125,
+      "like_rate": 0.125,
+      "likes": 1,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 10
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -30851,6 +31821,29 @@
       "total_interactions": 5,
       "views": 16
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.4,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 16
+     }
     }
    ],
    "latest": {
@@ -31004,6 +31997,29 @@
       "total_interactions": 1,
       "views": 7
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.142857,
+      "like_rate": 0.142857,
+      "likes": 1,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 8
+     }
     }
    ],
    "latest": {
@@ -31011,20 +32027,20 @@
     "comments": 0,
     "follow_rate": 0.0,
     "follows": 0,
-    "interaction_rate": 0.166667,
-    "like_rate": 0.166667,
+    "interaction_rate": 0.142857,
+    "like_rate": 0.142857,
     "likes": 1,
     "profile_activity": 0,
     "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 6,
+    "reach": 7,
     "reposts": 0,
     "save_rate": 0.0,
     "saved": 0,
     "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 1,
-    "views": 7
+    "views": 8
    },
    "media_id": "17995721037117368",
    "media_product_type": "FEED",
@@ -31107,6 +32123,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.125,
+      "like_rate": 0.125,
+      "likes": 1,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.125,
+      "profile_visits": 1,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 11
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -31234,6 +32273,29 @@
       "total_interactions": 2,
       "views": 13
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.222222,
+      "like_rate": 0.222222,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 14
+     }
     }
    ],
    "latest": {
@@ -31241,20 +32303,20 @@
     "comments": 0,
     "follow_rate": 0.0,
     "follows": 0,
-    "interaction_rate": 0.25,
-    "like_rate": 0.25,
+    "interaction_rate": 0.222222,
+    "like_rate": 0.222222,
     "likes": 2,
     "profile_activity": 0,
     "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 8,
+    "reach": 9,
     "reposts": 0,
     "save_rate": 0.0,
     "saved": 0,
     "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 13
+    "views": 14
    },
    "media_id": "18112226393565099",
    "media_product_type": "FEED",
@@ -31295,6 +32357,29 @@
       "total_interactions": 2,
       "views": 9
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.4,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 5,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 10
+     }
     }
    ],
    "latest": {
@@ -31302,20 +32387,20 @@
     "comments": 0,
     "follow_rate": 0.0,
     "follows": 0,
-    "interaction_rate": 0.5,
-    "like_rate": 0.5,
+    "interaction_rate": 0.4,
+    "like_rate": 0.4,
     "likes": 2,
     "profile_activity": 0,
     "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 4,
+    "reach": 5,
     "reposts": 0,
     "save_rate": 0.0,
     "saved": 0,
     "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 9
+    "views": 10
    },
    "media_id": "18130054223476241",
    "media_product_type": "FEED",
@@ -31329,6 +32414,67 @@
     "ig_reels_avg_watch_time": "GET 18130054223476241/insights failed (400): (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
     "ig_reels_video_view_total_time": "GET 18130054223476241/insights failed (400): (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
     "reels_skip_rate": "GET 18130054223476241/insights failed (400): (#100) The Media Insights API does not support the reels_skip_rate metric for this media product type."
+   }
+  },
+  "ig-nature-38-celestial-gold-huggie-earrings-moon-star-duo": {
+   "caption": "The evening star isn't a star at all. It's Venus.\n\nCelestial Gold Huggie Earrings: a moon with blue stones on one ear and a star on the other. Swipe to see both.\n\nA gift for the nature lover on your list. Shop the Celestial Gold Huggie Earrings, Moon & Star Duo through the link in bio.\n\n#amiees #naturejewelry #eveningstar #celestialjewelry #huggieearrings",
+   "history": [
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 1,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 2,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 3
+     }
+    }
+   ],
+   "latest": {
+    "comment_rate": 0.0,
+    "comments": 0,
+    "follow_rate": 0.0,
+    "follows": 0,
+    "interaction_rate": 0.5,
+    "like_rate": 0.5,
+    "likes": 1,
+    "profile_activity": 0,
+    "profile_visit_rate": 0.0,
+    "profile_visits": 0,
+    "reach": 2,
+    "reposts": 0,
+    "save_rate": 0.0,
+    "saved": 0,
+    "share_rate": 0.0,
+    "shares": 0,
+    "total_interactions": 1,
+    "views": 3
+   },
+   "media_id": "17880529554582428",
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dg3ZMZrId8l/",
+   "post_id": "ig-nature-38-celestial-gold-huggie-earrings-moon-star-duo",
+   "posted_at": "2026-12-12T22:37:52+00:00",
+   "product": "celestial-gold-huggie-earrings-moon-star-duo",
+   "series": "nature",
+   "unsupported_metrics": {
+    "ig_reels_avg_watch_time": "GET 17880529554582428/insights failed (400): (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
+    "ig_reels_video_view_total_time": "GET 17880529554582428/insights failed (400): (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
+    "reels_skip_rate": "GET 17880529554582428/insights failed (400): (#100) The Media Insights API does not support the reels_skip_rate metric for this media product type."
    }
   },
   "ig-radiant-bloom-flower-necklace-1": {
@@ -32302,6 +33448,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.214286,
+      "like_rate": 0.214286,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.071429,
+      "profile_visits": 1,
+      "reach": 14,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 34
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -33349,6 +34518,29 @@
       "total_interactions": 3,
       "views": 25
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.3,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 25
+     }
     }
    ],
    "latest": {
@@ -34356,6 +35548,29 @@
     },
     {
      "collected_at": "2026-12-12T07:06:12+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 6,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 14
+     }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -35403,6 +36618,29 @@
       "total_interactions": 3,
       "views": 18
      }
+    },
+    {
+     "collected_at": "2026-12-13T05:38:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.6,
+      "like_rate": 0.6,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 5,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 18
+     }
     }
    ],
    "latest": {
@@ -35441,5 +36679,5 @@
   }
  },
  "schema_version": 1,
- "updated_at": "2026-12-12T07:06:12+00:00"
+ "updated_at": "2026-12-13T05:38:42+00:00"
 }
