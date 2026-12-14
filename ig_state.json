@@ -508,6 +508,10 @@
     "posted_at": "2026-12-12T22:37:52+00:00",
     "publish_started_at": "2026-12-12T22:37:46.080385+00:00"
   },
+  "ig-nature-39-hanging-kitty-necklace": {
+    "attempts": 1,
+    "last_error": "MetaAPIError: publication did not complete; inspect the run"
+  },
   "ig-radiant-bloom-flower-necklace-1": {
     "attempts": 1,
     "media_id": "18094257821429016",
