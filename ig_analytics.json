@@ -359,12 +359,20 @@
    "id": "17841454700426833",
    "media_count": 122,
    "username": "amiees.com_"
+  },
+  {
+   "collected_at": "2026-12-15T11:30:42+00:00",
+   "followers_count": 32,
+   "follows_count": 5,
+   "id": "17841454700426833",
+   "media_count": 123,
+   "username": "amiees.com_"
   }
  ],
  "last_run": {
-  "collected_at": "2026-12-14T05:08:06+00:00",
+  "collected_at": "2026-12-15T11:30:42+00:00",
   "insights_permission_notes": [],
-  "posts_collected": 52,
+  "posts_collected": 53,
   "posts_skipped": 0
  },
  "posts": {
@@ -1398,20 +1406,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.6,
+      "like_rate": 0.6,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.2,
+      "profile_visits": 1,
+      "reach": 5,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 12
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.6,
+    "like_rate": 0.6,
     "likes": 3,
     "profile_activity": 0,
-    "profile_visits": 0,
-    "reach": 0,
+    "profile_visit_rate": 0.2,
+    "profile_visits": 1,
+    "reach": 5,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 12
    },
    "media_id": "18485258080128763",
    "media_product_type": "FEED",
@@ -2457,20 +2495,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.111111,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.444444,
+      "like_rate": 0.333333,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.222222,
+      "profile_visits": 2,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 30
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.111111,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.444444,
+    "like_rate": 0.333333,
     "likes": 3,
     "profile_activity": 0,
-    "profile_visits": 0,
-    "reach": 0,
+    "profile_visit_rate": 0.222222,
+    "profile_visits": 2,
+    "reach": 9,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 30
    },
    "media_id": "18126876170298821",
    "media_product_type": "FEED",
@@ -3516,20 +3584,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.333333,
+      "like_rate": 0.333333,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 6,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 19
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.333333,
+    "like_rate": 0.333333,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 6,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 2,
+    "views": 19
    },
    "media_id": "17991037415862762",
    "media_product_type": "FEED",
@@ -4575,20 +4673,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.142857,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.571429,
+      "like_rate": 0.428571,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 23
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.142857,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.571429,
+    "like_rate": 0.428571,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 7,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 23
    },
    "media_id": "17910599241502450",
    "media_product_type": "FEED",
@@ -5634,20 +5762,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.428571,
+      "like_rate": 0.428571,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.142857,
+      "profile_visits": 1,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 18
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.428571,
+    "like_rate": 0.428571,
     "likes": 3,
     "profile_activity": 0,
-    "profile_visits": 0,
-    "reach": 0,
+    "profile_visit_rate": 0.142857,
+    "profile_visits": 1,
+    "reach": 7,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 18
    },
    "media_id": "18116399759000753",
    "media_product_type": "FEED",
@@ -6693,20 +6851,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.166667,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.666667,
+      "like_rate": 0.5,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 6,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 19
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.166667,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.666667,
+    "like_rate": 0.5,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 6,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 19
    },
    "media_id": "18635688835062373",
    "media_product_type": "FEED",
@@ -7752,20 +7940,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 6,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 14
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.5,
+    "like_rate": 0.5,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 6,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 14
    },
    "media_id": "18355636594169379",
    "media_product_type": "FEED",
@@ -8811,20 +9029,50 @@
       "total_interactions": 4,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 22
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.5,
+    "like_rate": 0.5,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 8,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 0
+    "views": 22
    },
    "media_id": "18115283074835845",
    "media_product_type": "FEED",
@@ -9596,22 +9844,48 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.052632,
+      "comments": 1,
+      "ig_reels_avg_watch_time": 4793,
+      "ig_reels_video_view_total_time": 100661,
+      "interaction_rate": 0.210526,
+      "like_rate": 0.157895,
+      "likes": 3,
+      "reach": 19,
+      "reels_skip_rate": 61.9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 27
+     }
     }
    ],
    "hook": "Spot the blue butterflies.",
    "hypothesis": "A short nature detail reveal paired with commercially eligible native trending audio may increase qualified profile visits. This is exploratory, not a controlled comparison or evidence of a winner.",
    "latest": {
+    "comment_rate": 0.052632,
     "comments": 1,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0,
+    "ig_reels_avg_watch_time": 4793,
+    "ig_reels_video_view_total_time": 100661,
+    "interaction_rate": 0.210526,
+    "like_rate": 0.157895,
     "likes": 3,
-    "reach": 0,
-    "reels_skip_rate": 0,
+    "reach": 19,
+    "reels_skip_rate": 61.9,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 27
    },
    "media_id": "17899111263411292",
    "media_product_type": "REELS",
@@ -10411,22 +10685,48 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 2640,
+      "ig_reels_video_view_total_time": 213915,
+      "interaction_rate": 0.037037,
+      "like_rate": 0.024691,
+      "likes": 2,
+      "reach": 81,
+      "reels_skip_rate": 76.5,
+      "reposts": 0,
+      "save_rate": 0.012346,
+      "saved": 1,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 95
+     }
     }
    ],
    "hook": "Spot the dolphin.",
    "hypothesis": "A short nature detail reveal paired with commercially eligible native trending audio may increase qualified profile visits. This is exploratory, not a controlled comparison or evidence of a winner.",
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0,
+    "ig_reels_avg_watch_time": 2640,
+    "ig_reels_video_view_total_time": 213915,
+    "interaction_rate": 0.037037,
+    "like_rate": 0.024691,
     "likes": 2,
-    "reach": 0,
-    "reels_skip_rate": 0,
+    "reach": 81,
+    "reels_skip_rate": 76.5,
     "reposts": 0,
+    "save_rate": 0.012346,
     "saved": 1,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 95
    },
    "media_id": "18120873157987350",
    "media_product_type": "REELS",
@@ -11479,20 +11779,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.125,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.625,
+      "like_rate": 0.5,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 14
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.125,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.625,
+    "like_rate": 0.5,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 8,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 5,
+    "views": 14
    },
    "media_id": "18077615648746016",
    "media_product_type": "FEED",
@@ -12538,20 +12868,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.428571,
+      "like_rate": 0.428571,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.142857,
+      "profile_visits": 1,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 17
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.428571,
+    "like_rate": 0.428571,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.142857,
     "profile_visits": 1,
-    "reach": 0,
+    "reach": 7,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 17
    },
    "media_id": "17914746786501300",
    "media_product_type": "FEED",
@@ -13574,20 +13934,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.25,
+      "like_rate": 0.25,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.25,
+      "profile_visits": 2,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 15
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.25,
+    "like_rate": 0.25,
     "likes": 2,
     "profile_activity": 0,
-    "profile_visits": 0,
-    "reach": 0,
+    "profile_visit_rate": 0.25,
+    "profile_visits": 2,
+    "reach": 8,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 2,
+    "views": 15
    },
    "media_id": "17911086630482767",
    "media_product_type": "FEED",
@@ -14587,20 +14977,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.4,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 24
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.4,
+    "like_rate": 0.4,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 24
    },
    "media_id": "18129758027304810",
    "media_product_type": "FEED",
@@ -15577,20 +15997,50 @@
       "total_interactions": 5,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.090909,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.454545,
+      "like_rate": 0.363636,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 11,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 22
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.090909,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.454545,
+    "like_rate": 0.363636,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 11,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 5,
-    "views": 0
+    "views": 22
    },
    "media_id": "17995807251105081",
    "media_product_type": "FEED",
@@ -16544,20 +16994,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.125,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.625,
+      "like_rate": 0.5,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 29
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.125,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.625,
+    "like_rate": 0.5,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 8,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 5,
+    "views": 29
    },
    "media_id": "18633580288045805",
    "media_product_type": "FEED",
@@ -17488,20 +17968,50 @@
       "total_interactions": 5,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.083333,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.416667,
+      "like_rate": 0.333333,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 12,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 16
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.083333,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.416667,
+    "like_rate": 0.333333,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 12,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 5,
-    "views": 0
+    "views": 16
    },
    "media_id": "18148132768576544",
    "media_product_type": "FEED",
@@ -18386,20 +18896,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.222222,
+      "like_rate": 0.222222,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 16
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.222222,
+    "like_rate": 0.222222,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 9,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 2,
+    "views": 16
    },
    "media_id": "18125492209900780",
    "media_product_type": "FEED",
@@ -19261,20 +19801,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.142857,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.714286,
+      "like_rate": 0.428571,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.142857,
+      "shares": 1,
+      "total_interactions": 5,
+      "views": 13
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.142857,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.714286,
+    "like_rate": 0.428571,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 7,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "share_rate": 0.142857,
+    "shares": 1,
+    "total_interactions": 5,
+    "views": 13
    },
    "media_id": "18077425724478586",
    "media_product_type": "FEED",
@@ -20113,20 +20683,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.3,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 20
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.3,
+    "like_rate": 0.3,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 20
    },
    "media_id": "18119623783789513",
    "media_product_type": "FEED",
@@ -20942,20 +21542,50 @@
       "total_interactions": 5,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.111111,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.555556,
+      "like_rate": 0.444444,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 14
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.111111,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.555556,
+    "like_rate": 0.444444,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 9,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 5,
-    "views": 0
+    "views": 14
    },
    "media_id": "18482678992118642",
    "media_product_type": "FEED",
@@ -21725,20 +22355,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.285714,
+      "like_rate": 0.285714,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 13
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.285714,
+    "like_rate": 0.285714,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 7,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 2,
+    "views": 13
    },
    "media_id": "17956035966271785",
    "media_product_type": "FEED",
@@ -22508,20 +23168,50 @@
       "total_interactions": 2,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.222222,
+      "like_rate": 0.222222,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 20
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.222222,
+    "like_rate": 0.222222,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 9,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 0
+    "views": 20
    },
    "media_id": "18136194016740542",
    "media_product_type": "FEED",
@@ -23245,20 +23935,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.2,
+      "like_rate": 0.2,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 21
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.2,
+    "like_rate": 0.2,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 2,
+    "views": 21
    },
    "media_id": "18112684499225774",
    "media_product_type": "FEED",
@@ -23959,20 +24679,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.090909,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.363636,
+      "like_rate": 0.272727,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 11,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 17
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.090909,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.363636,
+    "like_rate": 0.272727,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 11,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 17
    },
    "media_id": "18000320558829523",
    "media_product_type": "FEED",
@@ -24650,20 +25400,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.3,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 18
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.3,
+    "like_rate": 0.3,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 18
    },
    "media_id": "17915914641285068",
    "media_product_type": "FEED",
@@ -25311,20 +26091,50 @@
       "total_interactions": 4,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.076923,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.307692,
+      "like_rate": 0.230769,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 13,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 27
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.076923,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.307692,
+    "like_rate": 0.230769,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 13,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 0
+    "views": 27
    },
    "media_id": "18117943145045177",
    "media_product_type": "FEED",
@@ -25956,20 +26766,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.076923,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.384615,
+      "like_rate": 0.307692,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 13,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 28
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.076923,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.384615,
+    "like_rate": 0.307692,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 13,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 5,
+    "views": 28
    },
    "media_id": "17979246884935215",
    "media_product_type": "FEED",
@@ -26578,20 +27418,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 26
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.1,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.4,
+    "like_rate": 0.3,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 26
    },
    "media_id": "18118346801119402",
    "media_product_type": "FEED",
@@ -26832,20 +27702,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 13
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.1,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.4,
+    "like_rate": 0.3,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 13
    },
    "media_id": "17894910774455561",
    "media_product_type": "FEED",
@@ -27408,20 +28308,50 @@
       "total_interactions": 2,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.285714,
+      "like_rate": 0.285714,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 14
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.285714,
+    "like_rate": 0.285714,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 7,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 0
+    "views": 14
    },
    "media_id": "18133720991308636",
    "media_product_type": "FEED",
@@ -27961,20 +28891,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.111111,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.444444,
+      "like_rate": 0.333333,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 23
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.111111,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.444444,
+    "like_rate": 0.333333,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 9,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 23
    },
    "media_id": "18069294335792229",
    "media_product_type": "FEED",
@@ -28491,20 +29451,50 @@
       "total_interactions": 3,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.333333,
+      "like_rate": 0.333333,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.222222,
+      "profile_visits": 2,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 24
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.333333,
+    "like_rate": 0.333333,
     "likes": 3,
     "profile_activity": 0,
-    "profile_visits": 0,
-    "reach": 0,
+    "profile_visit_rate": 0.222222,
+    "profile_visits": 2,
+    "reach": 9,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 3,
-    "views": 0
+    "views": 24
    },
    "media_id": "18003493466817021",
    "media_product_type": "FEED",
@@ -28998,20 +29988,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.4,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 27
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.1,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.5,
+    "like_rate": 0.4,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 5,
+    "views": 27
    },
    "media_id": "17979904424995887",
    "media_product_type": "FEED",
@@ -29459,20 +30479,50 @@
       "total_interactions": 4,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 19
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.1,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.4,
+    "like_rate": 0.3,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 0
+    "views": 19
    },
    "media_id": "18119798135277612",
    "media_product_type": "FEED",
@@ -29920,20 +30970,50 @@
       "total_interactions": 5,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.090909,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.454545,
+      "like_rate": 0.363636,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.090909,
+      "profile_visits": 1,
+      "reach": 11,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 20
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.090909,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.454545,
+    "like_rate": 0.363636,
     "likes": 4,
     "profile_activity": 0,
-    "profile_visits": 0,
-    "reach": 0,
+    "profile_visit_rate": 0.090909,
+    "profile_visits": 1,
+    "reach": 11,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 5,
-    "views": 0
+    "views": 20
    },
    "media_id": "18102263801099838",
    "media_product_type": "FEED",
@@ -30358,20 +31438,50 @@
       "total_interactions": 4,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 16
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.5,
+    "like_rate": 0.5,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 8,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 0
+    "views": 16
    },
    "media_id": "17919617769496265",
    "media_product_type": "FEED",
@@ -30773,20 +31883,50 @@
       "total_interactions": 5,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.090909,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.454545,
+      "like_rate": 0.363636,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 11,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 20
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.090909,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.454545,
+    "like_rate": 0.363636,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 11,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 5,
-    "views": 0
+    "views": 20
    },
    "media_id": "17919942582497901",
    "media_product_type": "FEED",
@@ -31142,20 +32282,50 @@
       "total_interactions": 3,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.3,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 16
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.3,
+    "like_rate": 0.3,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 3,
-    "views": 0
+    "views": 16
    },
    "media_id": "18251832097311608",
    "media_product_type": "FEED",
@@ -31488,20 +32658,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.076923,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.384615,
+      "like_rate": 0.307692,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 13,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 27
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.076923,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.384615,
+    "like_rate": 0.307692,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 13,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 5,
+    "views": 27
    },
    "media_id": "18350848573255018",
    "media_product_type": "FEED",
@@ -31811,20 +33011,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.307692,
+      "like_rate": 0.307692,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 13,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 4,
+      "views": 21
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.307692,
+    "like_rate": 0.307692,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 13,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 4,
+    "views": 21
    },
    "media_id": "18046645166837145",
    "media_product_type": "FEED",
@@ -32042,20 +33272,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.125,
+      "like_rate": 0.125,
+      "likes": 1,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 10
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.125,
+    "like_rate": 0.125,
     "likes": 1,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 8,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 1,
+    "views": 10
    },
    "media_id": "17945045193380048",
    "media_product_type": "FEED",
@@ -32250,20 +33510,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.1,
+      "comments": 1,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.4,
+      "likes": 4,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 5,
+      "views": 16
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.1,
     "comments": 1,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.5,
+    "like_rate": 0.4,
     "likes": 4,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 5,
+    "views": 16
    },
    "media_id": "18182314339453888",
    "media_product_type": "FEED",
@@ -32435,20 +33725,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.142857,
+      "like_rate": 0.142857,
+      "likes": 1,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 7,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 8
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.142857,
+    "like_rate": 0.142857,
     "likes": 1,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 7,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 1,
+    "views": 8
    },
    "media_id": "17995721037117368",
    "media_product_type": "FEED",
@@ -32590,20 +33910,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.125,
+      "like_rate": 0.125,
+      "likes": 1,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.125,
+      "profile_visits": 1,
+      "reach": 8,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 11
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.125,
+    "like_rate": 0.125,
     "likes": 1,
     "profile_activity": 0,
-    "profile_visits": 0,
-    "reach": 0,
+    "profile_visit_rate": 0.125,
+    "profile_visits": 1,
+    "reach": 8,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 1,
+    "views": 11
    },
    "media_id": "18112449134190868",
    "media_product_type": "FEED",
@@ -32729,20 +34079,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.222222,
+      "like_rate": 0.222222,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 9,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 14
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.222222,
+    "like_rate": 0.222222,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 9,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 2,
+    "views": 14
    },
    "media_id": "18112226393565099",
    "media_product_type": "FEED",
@@ -32822,20 +34202,50 @@
       "total_interactions": 2,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.4,
+      "like_rate": 0.4,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 5,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 10
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.4,
+    "like_rate": 0.4,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 5,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 0
+    "views": 10
    },
    "media_id": "18130054223476241",
    "media_product_type": "FEED",
@@ -32892,20 +34302,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.666667,
+      "like_rate": 0.666667,
+      "likes": 2,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 3,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 5
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.666667,
+    "like_rate": 0.666667,
     "likes": 2,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 3,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 2,
+    "views": 5
    },
    "media_id": "17880529554582428",
    "media_product_type": "FEED",
@@ -32919,6 +34359,67 @@
     "ig_reels_avg_watch_time": "GET 17880529554582428/insights failed (400): (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
     "ig_reels_video_view_total_time": "GET 17880529554582428/insights failed (400): (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
     "reels_skip_rate": "GET 17880529554582428/insights failed (400): (#100) The Media Insights API does not support the reels_skip_rate metric for this media product type."
+   }
+  },
+  "ig-nature-39-hanging-kitty-necklace": {
+   "caption": "A cat's whiskers are about as wide as its body, so they work like a built in measuring tape.\n\nThe Hanging Kitty Necklace: a small brushed silver cat hanging on by its front paws.\n\nA gift for the nature lover on your list. Shop the Hanging Kitty Necklace through the link in bio.\n\n#amiees #naturejewelry #catlover #catnecklace #minimaljewelry",
+   "history": [
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.25,
+      "like_rate": 0.25,
+      "likes": 1,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 4,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 8
+     }
+    }
+   ],
+   "latest": {
+    "comment_rate": 0.0,
+    "comments": 0,
+    "follow_rate": 0.0,
+    "follows": 0,
+    "interaction_rate": 0.25,
+    "like_rate": 0.25,
+    "likes": 1,
+    "profile_activity": 0,
+    "profile_visit_rate": 0.0,
+    "profile_visits": 0,
+    "reach": 4,
+    "reposts": 0,
+    "save_rate": 0.0,
+    "saved": 0,
+    "share_rate": 0.0,
+    "shares": 0,
+    "total_interactions": 1,
+    "views": 8
+   },
+   "media_id": "18134272120944837",
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dg89WitF5_K/",
+   "post_id": "ig-nature-39-hanging-kitty-necklace",
+   "posted_at": "2026-12-15T02:30:02+00:00",
+   "product": "hanging-kitty-necklace",
+   "series": "nature",
+   "unsupported_metrics": {
+    "ig_reels_avg_watch_time": "GET 18134272120944837/insights failed (400): (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
+    "ig_reels_video_view_total_time": "GET 18134272120944837/insights failed (400): (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
+    "reels_skip_rate": "GET 18134272120944837/insights failed (400): (#100) The Media Insights API does not support the reels_skip_rate metric for this media product type."
    }
   },
   "ig-radiant-bloom-flower-necklace-1": {
@@ -33951,20 +35452,50 @@
       "total_interactions": 3,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.214286,
+      "like_rate": 0.214286,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.071429,
+      "profile_visits": 1,
+      "reach": 14,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 34
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.214286,
+    "like_rate": 0.214286,
     "likes": 3,
     "profile_activity": 0,
-    "profile_visits": 0,
-    "reach": 0,
+    "profile_visit_rate": 0.071429,
+    "profile_visits": 1,
+    "reach": 14,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 3,
-    "views": 0
+    "views": 34
    },
    "media_id": "18094257821429016",
    "media_product_type": "FEED",
@@ -35010,20 +36541,50 @@
       "total_interactions": 3,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.3,
+      "like_rate": 0.3,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 10,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 25
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.3,
+    "like_rate": 0.3,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 10,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 3,
-    "views": 0
+    "views": 25
    },
    "media_id": "18111764324613719",
    "media_product_type": "FEED",
@@ -36069,20 +37630,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.5,
+      "like_rate": 0.5,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 6,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 14
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.5,
+    "like_rate": 0.5,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 6,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 14
    },
    "media_id": "17927983545184089",
    "media_product_type": "FEED",
@@ -37128,20 +38719,50 @@
       "total_interactions": 0,
       "views": 0
      }
+    },
+    {
+     "collected_at": "2026-12-15T11:30:42+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.6,
+      "like_rate": 0.6,
+      "likes": 3,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 5,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 3,
+      "views": 18
+     }
     }
    ],
    "latest": {
+    "comment_rate": 0.0,
     "comments": 0,
+    "follow_rate": 0.0,
     "follows": 0,
+    "interaction_rate": 0.6,
+    "like_rate": 0.6,
     "likes": 3,
     "profile_activity": 0,
+    "profile_visit_rate": 0.0,
     "profile_visits": 0,
-    "reach": 0,
+    "reach": 5,
     "reposts": 0,
+    "save_rate": 0.0,
     "saved": 0,
+    "share_rate": 0.0,
     "shares": 0,
-    "total_interactions": 0,
-    "views": 0
+    "total_interactions": 3,
+    "views": 18
    },
    "media_id": "18493824418102180",
    "media_product_type": "FEED",
@@ -37159,5 +38780,5 @@
   }
  },
  "schema_version": 1,
- "updated_at": "2026-12-14T05:08:06+00:00"
+ "updated_at": "2026-12-15T11:30:42+00:00"
 }
