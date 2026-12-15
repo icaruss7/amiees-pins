@@ -509,8 +509,12 @@
     "publish_started_at": "2026-12-12T22:37:46.080385+00:00"
   },
   "ig-nature-39-hanging-kitty-necklace": {
-    "attempts": 1,
-    "last_error": "MetaAPIError: publication did not complete; inspect the run"
+    "account_id": "17841454700426833",
+    "attempts": 2,
+    "container_id": "18057008849823348",
+    "fingerprint": "eca8ec78b690a3b6ea33acb09a0c58e4918e69e7308475336537604991dbc1e5",
+    "last_error": "MetaAPIError: publication did not complete; inspect the run",
+    "phase": "ready"
   },
   "ig-radiant-bloom-flower-necklace-1": {
     "attempts": 1,
