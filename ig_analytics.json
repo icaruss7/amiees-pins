@@ -369,18 +369,18 @@
    "username": "amiees.com_"
   },
   {
-   "collected_at": "2026-12-16T06:59:12+00:00",
+   "collected_at": "2026-12-16T22:14:02+00:00",
    "followers_count": 32,
    "follows_count": 5,
    "id": "17841454700426833",
-   "media_count": 124,
+   "media_count": 125,
    "username": "amiees.com_"
   }
  ],
  "last_run": {
-  "collected_at": "2026-12-16T06:59:12+00:00",
+  "collected_at": "2026-12-16T22:14:02+00:00",
   "insights_permission_notes": [],
-  "posts_collected": 54,
+  "posts_collected": 55,
   "posts_skipped": 0
  },
  "posts": {
@@ -1439,7 +1439,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -2551,7 +2551,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.111111,
       "comments": 1,
@@ -3663,7 +3663,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -4775,7 +4775,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.142857,
       "comments": 1,
@@ -5887,7 +5887,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -6999,7 +6999,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.166667,
       "comments": 1,
@@ -8111,7 +8111,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -9223,7 +9223,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -10059,7 +10059,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.052632,
       "comments": 1,
@@ -10921,7 +10921,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -12038,7 +12038,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.125,
       "comments": 1,
@@ -13150,7 +13150,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -14239,7 +14239,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -15305,7 +15305,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -16348,7 +16348,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.090909,
       "comments": 1,
@@ -17368,7 +17368,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.125,
       "comments": 1,
@@ -18365,7 +18365,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.083333,
       "comments": 1,
@@ -19316,7 +19316,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -20244,7 +20244,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.142857,
       "comments": 1,
@@ -21149,7 +21149,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -22031,7 +22031,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.111111,
       "comments": 1,
@@ -22867,7 +22867,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -23703,7 +23703,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -24493,7 +24493,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -25260,7 +25260,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.090909,
       "comments": 1,
@@ -26004,7 +26004,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -26718,7 +26718,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.076923,
       "comments": 1,
@@ -27416,7 +27416,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.076923,
       "comments": 1,
@@ -28091,7 +28091,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.1,
       "comments": 1,
@@ -28398,7 +28398,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.1,
       "comments": 1,
@@ -29027,7 +29027,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -29633,7 +29633,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.111111,
       "comments": 1,
@@ -30216,7 +30216,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -30776,7 +30776,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.1,
       "comments": 1,
@@ -31290,7 +31290,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.1,
       "comments": 1,
@@ -31804,7 +31804,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.090909,
       "comments": 1,
@@ -32295,7 +32295,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -32763,7 +32763,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.090909,
       "comments": 1,
@@ -33185,7 +33185,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -33584,7 +33584,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.076923,
       "comments": 1,
@@ -33960,7 +33960,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -34244,7 +34244,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -34505,7 +34505,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.1,
       "comments": 1,
@@ -34743,7 +34743,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -34951,7 +34951,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -35143,7 +35143,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -35289,7 +35289,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -35412,7 +35412,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -35496,7 +35496,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -35515,7 +35515,7 @@
       "share_rate": 0.0,
       "shares": 0,
       "total_interactions": 3,
-      "views": 16
+      "views": 19
      }
     }
    ],
@@ -35537,7 +35537,7 @@
     "share_rate": 0.0,
     "shares": 0,
     "total_interactions": 3,
-    "views": 16
+    "views": 19
    },
    "media_id": "18134272120944837",
    "media_product_type": "FEED",
@@ -35557,7 +35557,7 @@
    "caption": "Most coastlines get two high tides a day, and every one refills the tide pools.\n\nThe Blue Fishtail Silver Ring: a blue enamel tail and a single crystal on an open band.\n\nA gift for the nature lover on your list. Shop the Blue Fishtail Silver Ring through the link in bio.\n\n#amiees #naturejewelry #tidepools #oceanlove #mermaidring",
    "history": [
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -35612,6 +35612,67 @@
     "ig_reels_avg_watch_time": "GET 18145152610616040/insights failed (400): (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
     "ig_reels_video_view_total_time": "GET 18145152610616040/insights failed (400): (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
     "reels_skip_rate": "GET 18145152610616040/insights failed (400): (#100) The Media Insights API does not support the reels_skip_rate metric for this media product type."
+   }
+  },
+  "ig-nature-41-crystal-blossom-jewelry-set": {
+   "caption": "Hanami, the tradition of picnicking under cherry blossoms, goes back more than a thousand years.\n\nThe Crystal Blossom Jewelry Set: the pendant necklace and matching studs, cupped silver petals with pink crystal centers.\n\nA gift for the nature lover on your list. Shop the Crystal Blossom Jewelry Set through the link in bio.\n\n#amiees #naturejewelry #cherryblossom #jewelryset #giftideas",
+   "history": [
+    {
+     "collected_at": "2026-12-16T22:14:02+00:00",
+     "metrics": {
+      "comment_rate": 0.0,
+      "comments": 0,
+      "follow_rate": 0.0,
+      "follows": 0,
+      "interaction_rate": 0.0,
+      "like_rate": 0.0,
+      "likes": 0,
+      "profile_activity": 0,
+      "profile_visit_rate": 0.0,
+      "profile_visits": 0,
+      "reach": 0,
+      "reposts": 0,
+      "save_rate": 0.0,
+      "saved": 0,
+      "share_rate": 0.0,
+      "shares": 0,
+      "total_interactions": 0,
+      "views": 2
+     }
+    }
+   ],
+   "latest": {
+    "comment_rate": 0.0,
+    "comments": 0,
+    "follow_rate": 0.0,
+    "follows": 0,
+    "interaction_rate": 0.0,
+    "like_rate": 0.0,
+    "likes": 0,
+    "profile_activity": 0,
+    "profile_visit_rate": 0.0,
+    "profile_visits": 0,
+    "reach": 0,
+    "reposts": 0,
+    "save_rate": 0.0,
+    "saved": 0,
+    "share_rate": 0.0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 2
+   },
+   "media_id": "18151104700609148",
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DhBjeLumkcU/",
+   "post_id": "ig-nature-41-crystal-blossom-jewelry-set",
+   "posted_at": "2026-12-16T21:20:06+00:00",
+   "product": "crystal-blossom-jewelry-set",
+   "series": "nature",
+   "unsupported_metrics": {
+    "ig_reels_avg_watch_time": "GET 18151104700609148/insights failed (400): (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
+    "ig_reels_video_view_total_time": "GET 18151104700609148/insights failed (400): (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
+    "reels_skip_rate": "GET 18151104700609148/insights failed (400): (#100) The Media Insights API does not support the reels_skip_rate metric for this media product type."
    }
   },
   "ig-radiant-bloom-flower-necklace-1": {
@@ -36669,7 +36730,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -37781,7 +37842,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -38893,7 +38954,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -40005,7 +40066,7 @@
      }
     },
     {
-     "collected_at": "2026-12-16T06:59:12+00:00",
+     "collected_at": "2026-12-16T22:14:02+00:00",
      "metrics": {
       "comment_rate": 0.0,
       "comments": 0,
@@ -40064,5 +40125,5 @@
   }
  },
  "schema_version": 1,
- "updated_at": "2026-12-16T06:59:12+00:00"
+ "updated_at": "2026-12-16T22:14:02+00:00"
 }

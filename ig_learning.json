@@ -4,27 +4,27 @@
   "followers": 32
  },
  "benchmarks": {
-  "avg_interaction_rate": 0.3840226666666667,
-  "avg_save_rate": 0.00022862962962962963,
-  "avg_share_rate": 0.0026455000000000003,
+  "avg_interaction_rate": 0.3770404363636364,
+  "avg_save_rate": 0.00022447272727272726,
+  "avg_share_rate": 0.0025974,
   "median_reach_or_views": 9.0
  },
  "data_notes": {
-  "collected_at": "2026-12-16T06:59:12+00:00",
+  "collected_at": "2026-12-16T22:14:02+00:00",
   "insights_permission_notes": [],
-  "posts_collected": 54,
+  "posts_collected": 55,
   "posts_skipped": 0
  },
- "generated_at": "2026-12-16T07:02:12+00:00",
+ "generated_at": "2026-12-16T22:16:12+00:00",
  "groups": {
   "format": {
    "FEED": {
-    "avg_interaction_rate": 0.39403194230769234,
-    "avg_reach": 8.653846153846153,
+    "avg_interaction_rate": 0.3865973773584906,
+    "avg_reach": 8.49056603773585,
     "avg_save_rate": 0.0,
-    "avg_share_rate": 0.00274725,
-    "avg_views": 18.26923076923077,
-    "n": 52
+    "avg_share_rate": 0.002695415094339623,
+    "avg_views": 18.0188679245283,
+    "n": 53
    },
    "REELS": {
     "avg_interaction_rate": 0.12378149999999999,
@@ -57,7 +57,7 @@
     "avg_reach": 9.333333333333334,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 20.333333333333332,
+    "avg_views": 21.333333333333332,
     "n": 3
    },
    "03:00 UTC": {
@@ -181,12 +181,12 @@
     "n": 7
    },
    "21:00 UTC": {
-    "avg_interaction_rate": 0.42857166666666663,
-    "avg_reach": 9.0,
+    "avg_interaction_rate": 0.32142875,
+    "avg_reach": 6.75,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 23.666666666666668,
-    "n": 3
+    "avg_views": 18.25,
+    "n": 4
    },
    "22:00 UTC": {
     "avg_interaction_rate": 0.4444445,
@@ -207,12 +207,12 @@
   },
   "series": {
    "nature": {
-    "avg_interaction_rate": 0.370773275,
-    "avg_reach": 9.025,
+    "avg_interaction_rate": 0.3617300243902439,
+    "avg_reach": 8.804878048780488,
     "avg_save_rate": 0.0,
-    "avg_share_rate": 0.0035714250000000005,
-    "avg_views": 17.55,
-    "n": 40
+    "avg_share_rate": 0.003484317073170732,
+    "avg_views": 17.24390243902439,
+    "n": 41
    },
    "product": {
     "avg_interaction_rate": 0.4218780714285714,
@@ -269,26 +269,26 @@
     "avg_reach": 7.5,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 14.666666666666666,
+    "avg_views": 15.166666666666666,
     "n": 6
    },
    "Wednesday": {
-    "avg_interaction_rate": 0.3642855,
-    "avg_reach": 7.75,
+    "avg_interaction_rate": 0.32380933333333334,
+    "avg_reach": 6.888888888888889,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 18.375,
-    "n": 8
+    "avg_views": 16.555555555555557,
+    "n": 9
    }
   }
  },
  "recommendations": [
   "Create follow-up variants around the strongest current winners: lucky-ladybug-gold-huggie-earrings, daisy-ring, bee-honeycomb-mismatched-earrings.",
-  "FEED is the strongest format with enough samples by interaction rate (39.40%); give it a larger share of the next test batch.",
+  "FEED is the strongest format with enough samples by interaction rate (38.66%); give it a larger share of the next test batch.",
   "Thursday currently has the strongest share rate among weekdays with at least two posts (1.79%). Treat this as provisional until the sample grows.",
   "Share rate is below 0.5%; test stronger send-worthy hooks such as 'send this to the friend who would wear #2' or identity/gift framing."
  ],
- "sample_size": 54,
+ "sample_size": 55,
  "top_posts": [
   {
    "interaction_rate": 0.714286,
