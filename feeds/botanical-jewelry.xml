@@ -5,7 +5,7 @@
     <link>https://amiees.com</link>
     <description>Nature inspired jewelry from Amiees.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:51:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:01:28 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Jewelry Gift Set | Botanical Jewelry</title>
@@ -762,6 +762,15 @@
       <pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
       <enclosure url="https://cdn.shopify.com/s/files/1/0677/3201/3371/files/nature-silver-flower-ear-jacket-earrings.jpg" length="0" type="image/jpeg"/>
       <media:content url="https://cdn.shopify.com/s/files/1/0677/3201/3371/files/nature-silver-flower-ear-jacket-earrings.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Daisy Petal Ring | Nature Inspired Jewelry</title>
+      <link>https://amiees.com/products/daisy-petal-ring?utm_source=pinterest&amp;utm_medium=organic&amp;utm_campaign=nature_series&amp;utm_content=amiees-nature-52-daisy-petal-ring</link>
+      <description>Daisies grow in fields, lawns and roadsides almost everywhere people live. The Daisy Petal Ring: pale enamel petals around a gold center, with one petal on the other end of the band. Shop the Daisy Petal Ring at amiees.com.</description>
+      <guid isPermaLink="false">amiees-nature-52-daisy-petal-ring</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://cdn.shopify.com/s/files/1/0677/3201/3371/files/nature-daisy-petal-ring.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://cdn.shopify.com/s/files/1/0677/3201/3371/files/nature-daisy-petal-ring.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
