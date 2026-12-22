@@ -601,7 +601,8 @@
     "attempts": 1,
     "container_id": "18057931520823348",
     "fingerprint": "5e2c830c0310642da40960124a2591b26ee38910d0e739db56a5a63353dd4382",
-    "phase": "ready"
+    "phase": "publishing",
+    "publish_started_at": "2026-12-22T19:34:09.861144+00:00"
   },
   "ig-radiant-bloom-flower-necklace-1": {
     "attempts": 1,
