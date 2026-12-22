@@ -4,27 +4,27 @@
   "followers": 31
  },
  "benchmarks": {
-  "avg_interaction_rate": 0.41189023333333336,
+  "avg_interaction_rate": 0.40077911666666666,
   "avg_save_rate": 0.00020576666666666666,
   "avg_share_rate": 0.00238095,
-  "median_reach_or_views": 8.5
+  "median_reach_or_views": 8.0
  },
  "data_notes": {
-  "collected_at": "2026-12-21T22:06:24+00:00",
+  "collected_at": "2026-12-22T20:27:04+00:00",
   "insights_permission_notes": [],
-  "posts_collected": 60,
+  "posts_collected": 61,
   "posts_skipped": 0
  },
- "generated_at": "2026-12-21T22:08:21+00:00",
+ "generated_at": "2026-12-22T20:28:57+00:00",
  "groups": {
   "format": {
    "FEED": {
-    "avg_interaction_rate": 0.42182501724137933,
-    "avg_reach": 8.172413793103448,
+    "avg_interaction_rate": 0.4103307586206897,
+    "avg_reach": 8.135593220338983,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0024630517241379314,
-    "avg_views": 17.06896551724138,
-    "n": 58
+    "avg_views": 16.966101694915253,
+    "n": 59
    },
    "REELS": {
     "avg_interaction_rate": 0.12378149999999999,
@@ -165,12 +165,12 @@
     "n": 3
    },
    "19:00 UTC": {
-    "avg_interaction_rate": 0.48023810000000006,
-    "avg_reach": 7.1,
+    "avg_interaction_rate": 0.4635714,
+    "avg_reach": 6.7272727272727275,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 14.9,
-    "n": 10
+    "avg_views": 14.272727272727273,
+    "n": 11
    },
    "20:00 UTC": {
     "avg_interaction_rate": 0.37717285714285714,
@@ -181,19 +181,19 @@
     "n": 7
    },
    "21:00 UTC": {
-    "avg_interaction_rate": 0.4857144,
-    "avg_reach": 7.0,
+    "avg_interaction_rate": 0.41904779999999997,
+    "avg_reach": 7.4,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 16.2,
+    "avg_views": 16.6,
     "n": 5
    },
    "22:00 UTC": {
-    "avg_interaction_rate": 0.4444445,
-    "avg_reach": 6.0,
+    "avg_interaction_rate": 0.361111,
+    "avg_reach": 6.5,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 12.5,
+    "avg_views": 13.0,
     "n": 2
    },
    "23:00 UTC": {
@@ -207,12 +207,12 @@
   },
   "series": {
    "nature": {
-    "avg_interaction_rate": 0.4088504565217391,
-    "avg_reach": 8.369565217391305,
+    "avg_interaction_rate": 0.39435769565217393,
+    "avg_reach": 8.319148936170214,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0031055869565217394,
-    "avg_views": 16.130434782608695,
-    "n": 46
+    "avg_views": 16.02127659574468,
+    "n": 47
    },
    "product": {
     "avg_interaction_rate": 0.4218780714285714,
@@ -225,27 +225,27 @@
   },
   "weekday": {
    "Friday": {
-    "avg_interaction_rate": 0.40127399999999996,
-    "avg_reach": 8.75,
+    "avg_interaction_rate": 0.3873850833333334,
+    "avg_reach": 8.833333333333334,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 17.666666666666668,
+    "avg_views": 17.833333333333332,
     "n": 12
    },
    "Monday": {
-    "avg_interaction_rate": 0.4242232222222222,
-    "avg_reach": 8.333333333333334,
+    "avg_interaction_rate": 0.3871862222222222,
+    "avg_reach": 8.555555555555555,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 15.88888888888889,
+    "avg_views": 16.11111111111111,
     "n": 9
    },
    "Saturday": {
-    "avg_interaction_rate": 0.4442085714285714,
-    "avg_reach": 8.285714285714286,
+    "avg_interaction_rate": 0.420399,
+    "avg_reach": 8.714285714285714,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 15.857142857142858,
+    "avg_views": 16.857142857142858,
     "n": 7
    },
    "Sunday": {
@@ -266,11 +266,11 @@
    },
    "Tuesday": {
     "avg_interaction_rate": 0.40551933333333334,
-    "avg_reach": 8.0,
+    "avg_reach": 6.857142857142857,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 16.333333333333332,
-    "n": 6
+    "avg_views": 14.0,
+    "n": 7
    },
    "Wednesday": {
     "avg_interaction_rate": 0.33968233333333336,
@@ -283,12 +283,12 @@
   }
  },
  "recommendations": [
-  "Create follow-up variants around the strongest current winners: lucky-ladybug-gold-huggie-earrings, harmony-koi-pin, sleek-kitty-ring.",
-  "FEED is the strongest format with enough samples by interaction rate (42.18%); give it a larger share of the next test batch.",
+  "Create follow-up variants around the strongest current winners: lucky-ladybug-gold-huggie-earrings, harmony-koi-pin, daisy-ring.",
+  "FEED is the strongest format with enough samples by interaction rate (41.03%); give it a larger share of the next test batch.",
   "Thursday currently has the strongest share rate among weekdays with at least two posts (1.59%). Treat this as provisional until the sample grows.",
   "Share rate is below 0.5%; test stronger send-worthy hooks such as 'send this to the friend who would wear #2' or identity/gift framing."
  ],
- "sample_size": 60,
+ "sample_size": 61,
  "top_posts": [
   {
    "interaction_rate": 0.714286,
@@ -297,7 +297,7 @@
    "product": "lucky-ladybug-gold-huggie-earrings",
    "reach": 7.0,
    "save_rate": 0.0,
-   "score": 0.276891,
+   "score": 0.279464,
    "share_rate": 0.142857,
    "views": 13.0
   },
@@ -308,20 +308,9 @@
    "product": "harmony-koi-pin",
    "reach": 1.0,
    "save_rate": 0.0,
-   "score": 0.255882,
+   "score": 0.25625,
    "share_rate": 0.0,
    "views": 2.0
-  },
-  {
-   "interaction_rate": 1.0,
-   "permalink": "https://www.instagram.com/p/DhOa351GrJr/",
-   "post_id": "ig-nature-46-sleek-kitty-ring",
-   "product": "sleek-kitty-ring",
-   "reach": 1.0,
-   "save_rate": 0.0,
-   "score": 0.255882,
-   "share_rate": 0.0,
-   "views": 1.0
   },
   {
    "interaction_rate": 0.625,
@@ -330,7 +319,7 @@
    "product": "daisy-ring",
    "reach": 8.0,
    "save_rate": 0.0,
-   "score": 0.203309,
+   "score": 0.20625,
    "share_rate": 0.0,
    "views": 14.0
   },
@@ -341,9 +330,20 @@
    "product": "bee-honeycomb-mismatched-earrings",
    "reach": 8.0,
    "save_rate": 0.0,
-   "score": 0.203309,
+   "score": 0.20625,
    "share_rate": 0.0,
    "views": 29.0
+  },
+  {
+   "interaction_rate": 0.666667,
+   "permalink": "https://www.instagram.com/p/DepmLzNIOJ3/",
+   "post_id": "ig-crystal-blossom-jewelry-set-1",
+   "product": "crystal-blossom-jewelry-set",
+   "reach": 6.0,
+   "save_rate": 0.0,
+   "score": 0.204167,
+   "share_rate": 0.0,
+   "views": 19.0
   }
  ]
 }
