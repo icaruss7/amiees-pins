@@ -1,16 +1,16 @@
 # Amiees Instagram Weekly Learning Report
 
-_Generated 2026-12-22T20:28:57+00:00_
+_Generated 2026-12-23T20:01:36+00:00_
 
 ## Snapshot
 
-- Published posts tracked: **61**
+- Published posts tracked: **62**
 - Followers: **31**
 - Follower change since tracking began: **+0**
 - Median reach/views per tracked post: **8**
-- Average share rate: **0.24%**
+- Average share rate: **0.23%**
 - Average save rate: **0.02%**
-- Average interaction rate: **40.08%**
+- Average interaction rate: **39.42%**
 
 ## Strongest posts
 
@@ -23,11 +23,11 @@ _Generated 2026-12-22T20:28:57+00:00_
 ## Current patterns
 
 ### Series
-- **nature** (n=47): avg reach 8, share rate 0.31%, save rate 0.00%, interaction rate 39.44%
+- **nature** (n=48): avg reach 8, share rate 0.30%, save rate 0.00%, interaction rate 38.60%
 - **product** (n=14): avg reach 14, share rate 0.00%, save rate 0.09%, interaction rate 42.19%
 
 ### Format
-- **FEED** (n=59): avg reach 8, share rate 0.25%, save rate 0.00%, interaction rate 41.03%
+- **FEED** (n=60): avg reach 8, share rate 0.24%, save rate 0.00%, interaction rate 40.34%
 - **REELS** (n=2): avg reach 50, share rate 0.00%, save rate 0.62%, interaction rate 12.38%
 
 ### Weekday
@@ -36,12 +36,12 @@ _Generated 2026-12-22T20:28:57+00:00_
 - **Saturday** (n=7): avg reach 9, share rate 0.00%, save rate 0.00%, interaction rate 42.04%
 - **Sunday** (n=8): avg reach 8, share rate 0.00%, save rate 0.00%, interaction rate 55.58%
 - **Thursday** (n=9): avg reach 17, share rate 1.59%, save rate 0.14%, interaction rate 33.71%
-- **Tuesday** (n=7): avg reach 7, share rate 0.00%, save rate 0.00%, interaction rate 40.55%
-- **Wednesday** (n=9): avg reach 8, share rate 0.00%, save rate 0.00%, interaction rate 33.97%
+- **Tuesday** (n=7): avg reach 7, share rate 0.00%, save rate 0.00%, interaction rate 34.76%
+- **Wednesday** (n=10): avg reach 7, share rate 0.00%, save rate 0.00%, interaction rate 33.97%
 
 ## Recommended next tests
 
 - Create follow-up variants around the strongest current winners: lucky-ladybug-gold-huggie-earrings, harmony-koi-pin, daisy-ring.
-- FEED is the strongest format with enough samples by interaction rate (41.03%); give it a larger share of the next test batch.
+- FEED is the strongest format with enough samples by interaction rate (40.34%); give it a larger share of the next test batch.
 - Thursday currently has the strongest share rate among weekdays with at least two posts (1.59%). Treat this as provisional until the sample grows.
 - Share rate is below 0.5%; test stronger send-worthy hooks such as 'send this to the friend who would wear #2' or identity/gift framing.
