@@ -4,27 +4,27 @@
   "followers": 31
  },
  "benchmarks": {
-  "avg_interaction_rate": 0.40935612903225804,
-  "avg_save_rate": 0.0001991290322580645,
-  "avg_share_rate": 0.0023041451612903227,
+  "avg_interaction_rate": 0.4187314285714286,
+  "avg_save_rate": 0.00019596825396825396,
+  "avg_share_rate": 0.0022675714285714287,
   "median_reach_or_views": 8.0
  },
  "data_notes": {
-  "collected_at": "2026-12-24T20:00:08+00:00",
+  "collected_at": "2026-12-25T19:54:23+00:00",
   "insights_permission_notes": [],
-  "posts_collected": 63,
+  "posts_collected": 64,
   "posts_skipped": 0
  },
- "generated_at": "2026-12-24T20:04:18+00:00",
+ "generated_at": "2026-12-25T19:56:45+00:00",
  "groups": {
   "format": {
    "FEED": {
-    "avg_interaction_rate": 0.41887528333333335,
-    "avg_reach": 7.983606557377049,
+    "avg_interaction_rate": 0.4284019180327869,
+    "avg_reach": 7.870967741935484,
     "avg_save_rate": 0.0,
-    "avg_share_rate": 0.00238095,
-    "avg_views": 16.62295081967213,
-    "n": 61
+    "avg_share_rate": 0.0023419180327868853,
+    "avg_views": 16.387096774193548,
+    "n": 62
    },
    "REELS": {
     "avg_interaction_rate": 0.12378149999999999,
@@ -158,18 +158,18 @@
    },
    "18:00 UTC": {
     "avg_interaction_rate": 0.413675,
-    "avg_reach": 8.0,
+    "avg_reach": 6.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 16.0,
-    "n": 3
+    "avg_views": 12.0,
+    "n": 4
    },
    "19:00 UTC": {
-    "avg_interaction_rate": 0.5113095,
-    "avg_reach": 6.153846153846154,
+    "avg_interaction_rate": 0.5489010769230769,
+    "avg_reach": 6.230769230769231,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 13.0,
+    "avg_views": 13.153846153846153,
     "n": 13
    },
    "20:00 UTC": {
@@ -207,12 +207,12 @@
   },
   "series": {
    "nature": {
-    "avg_interaction_rate": 0.4057038958333334,
-    "avg_reach": 8.122448979591837,
+    "avg_interaction_rate": 0.41783238775510206,
+    "avg_reach": 7.98,
     "avg_save_rate": 0.0,
-    "avg_share_rate": 0.0029761875,
-    "avg_views": 15.63265306122449,
-    "n": 49
+    "avg_share_rate": 0.002915448979591837,
+    "avg_views": 15.36,
+    "n": 50
    },
    "product": {
     "avg_interaction_rate": 0.4218780714285714,
@@ -226,11 +226,11 @@
   "weekday": {
    "Friday": {
     "avg_interaction_rate": 0.3873850833333334,
-    "avg_reach": 8.833333333333334,
+    "avg_reach": 8.153846153846153,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 17.833333333333332,
-    "n": 12
+    "avg_views": 16.46153846153846,
+    "n": 13
    },
    "Monday": {
     "avg_interaction_rate": 0.36866766666666667,
@@ -257,11 +257,11 @@
     "n": 8
    },
    "Thursday": {
-    "avg_interaction_rate": 0.3370876666666667,
-    "avg_reach": 15.6,
-    "avg_save_rate": 0.0013717777777777778,
-    "avg_share_rate": 0.015873,
-    "avg_views": 24.0,
+    "avg_interaction_rate": 0.4033789,
+    "avg_reach": 15.7,
+    "avg_save_rate": 0.0012346,
+    "avg_share_rate": 0.014285700000000002,
+    "avg_views": 24.2,
     "n": 10
    },
    "Tuesday": {
@@ -284,11 +284,11 @@
  },
  "recommendations": [
   "Create follow-up variants around the strongest current winners: lucky-ladybug-gold-huggie-earrings, harmony-koi-pin, honeybee-charm-gold-huggie-earrings.",
-  "FEED is the strongest format with enough samples by interaction rate (41.89%); give it a larger share of the next test batch.",
-  "Thursday currently has the strongest share rate among weekdays with at least two posts (1.59%). Treat this as provisional until the sample grows.",
+  "FEED is the strongest format with enough samples by interaction rate (42.84%); give it a larger share of the next test batch.",
+  "Thursday currently has the strongest share rate among weekdays with at least two posts (1.43%). Treat this as provisional until the sample grows.",
   "Share rate is below 0.5%; test stronger send-worthy hooks such as 'send this to the friend who would wear #2' or identity/gift framing."
  ],
- "sample_size": 63,
+ "sample_size": 64,
  "top_posts": [
   {
    "interaction_rate": 0.714286,
@@ -324,6 +324,17 @@
    "views": 2.0
   },
   {
+   "interaction_rate": 1.0,
+   "permalink": "https://www.instagram.com/p/DhV6xHomhCS/",
+   "post_id": "ig-nature-49-wonder-kitty-ring",
+   "product": "wonder-kitty-ring",
+   "reach": 1.0,
+   "save_rate": 0.0,
+   "score": 0.25625,
+   "share_rate": 0.0,
+   "views": 2.0
+  },
+  {
    "interaction_rate": 0.625,
    "permalink": "https://www.instagram.com/p/De-mE4BnTDP/",
    "post_id": "ig-nature-01-daisy-ring",
@@ -333,17 +344,6 @@
    "score": 0.20625,
    "share_rate": 0.0,
    "views": 14.0
-  },
-  {
-   "interaction_rate": 0.625,
-   "permalink": "https://www.instagram.com/p/DfNI4hFF4mu/",
-   "post_id": "ig-nature-06-bee-honeycomb-mismatched-earrings",
-   "product": "bee-honeycomb-mismatched-earrings",
-   "reach": 8.0,
-   "save_rate": 0.0,
-   "score": 0.20625,
-   "share_rate": 0.0,
-   "views": 29.0
   }
  ]
 }
