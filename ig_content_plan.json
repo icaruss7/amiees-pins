@@ -1,81 +1,81 @@
 {
   "data_summary": {
-    "analytics_collected_at": "2026-12-20T18:31:07+00:00",
+    "analytics_collected_at": "2026-12-27T18:54:06+00:00",
     "analytics_fresh": true,
-    "distinct_posts": 58,
-    "learning_median_reach_or_views": 9.0,
-    "learning_sample_size": 58,
-    "mature_posts": 56,
-    "median_reach": 9.0,
+    "distinct_posts": 66,
+    "learning_median_reach_or_views": 8.0,
+    "learning_sample_size": 66,
+    "mature_posts": 62,
+    "median_reach": 8.0,
     "metric_availability_posts": {
-      "comments": 58,
-      "follows": 56,
-      "likes": 58,
-      "profile_visits": 56,
-      "reach": 58,
-      "saved": 58,
-      "shares": 58,
-      "total_interactions": 58,
-      "views": 58
+      "comments": 66,
+      "follows": 64,
+      "likes": 66,
+      "profile_visits": 64,
+      "reach": 66,
+      "saved": 66,
+      "shares": 66,
+      "total_interactions": 66,
+      "views": 66
     },
     "sample_warning": "High percentages from a few reached accounts do not establish repeatable performance. No automatic winner decisions.",
-    "sum_post_reach_not_unique_audience": 572,
+    "sum_post_reach_not_unique_audience": 598,
     "upstream_ranking_policy": "Read learning context but do not inherit rankings, percentage claims or winner labels."
   },
   "days": [
     {
       "action": "Review proposed test; preserve scheduled posts.",
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "recommendation_ids": [
-        "test-2026-12-21-01"
+        "test-2026-12-28-01"
       ],
       "scheduled_posts": []
     },
     {
       "action": "Review proposed test; preserve scheduled posts.",
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "recommendation_ids": [
-        "test-2026-12-21-02"
+        "test-2026-12-28-02"
       ],
       "scheduled_posts": []
     },
     {
       "action": "Review proposed test; preserve scheduled posts.",
-      "date": "2026-12-23",
+      "date": "2026-12-30",
       "recommendation_ids": [
-        "test-2026-12-21-03"
+        "test-2026-12-28-03"
       ],
       "scheduled_posts": []
     },
     {
       "action": "Review proposed test; preserve scheduled posts.",
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "recommendation_ids": [
-        "test-2026-12-21-04"
+        "test-2026-12-28-04"
       ],
       "scheduled_posts": []
     },
     {
       "action": "Review proposed test; preserve scheduled posts.",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "recommendation_ids": [
-        "test-2026-12-21-05"
+        "test-2026-12-28-05"
       ],
       "scheduled_posts": []
     },
     {
       "action": "Review proposed test; preserve scheduled posts.",
-      "date": "2026-12-26",
+      "date": "2027-01-02",
       "recommendation_ids": [
-        "test-2026-12-21-06"
+        "test-2026-12-28-06"
       ],
       "scheduled_posts": []
     },
     {
       "action": "Review proposed test; preserve scheduled posts.",
-      "date": "2026-12-27",
+      "date": "2027-01-03",
       "recommendation_ids": [
-        "test-2026-12-21-07"
+        "test-2026-12-28-07"
       ],
       "scheduled_posts": []
     }
@@ -89,19 +89,13 @@
       "nature_fact_story",
       "product_showcase"
     ],
-    "protected_end": "2027-01-10",
+    "protected_end": "2027-01-17",
     "protected_products": [
       "aiko-cat-heart-earrings",
-      "blue-fishtail-silver-ring",
       "butterfly-choker-necklace",
       "celestial-rainbow-dome-huggie-earrings",
-      "crystal-blossom-jewelry-set",
       "daisy-petal-ring",
-      "dangling-cat-silver-necklace",
-      "hanging-kitty-necklace",
       "honeybee-charm-gold-huggie-earrings",
-      "radiant-bloom-flower-earrings",
-      "ring-of-daisies",
       "silver-flower-ear-jacket-earrings",
       "sleek-kitty-ring",
       "sterling-silver-elephant-ring",
@@ -121,83 +115,6 @@
       },
       {
         "concept": "nature_fact_story",
-        "date": "2026-12-10",
-        "hook": "Cats can turn their ears 180 degrees, using more than 30 muscles in each ear.",
-        "overdue": true,
-        "post_id": "ig-nature-46-sleek-kitty-ring",
-        "product": "sleek-kitty-ring",
-        "release_at_local": "2026-12-10T19:00:00-05:00",
-        "release_at_utc": "2026-12-11T00:00:00+00:00",
-        "series": "nature"
-      },
-      {
-        "concept": "nature_fact_story",
-        "date": "2026-12-11",
-        "hook": "On a clear, dark night you can see a few thousand stars without a telescope.",
-        "overdue": true,
-        "post_id": "ig-nature-47-celestial-rainbow-dome-huggie-earrings",
-        "product": "celestial-rainbow-dome-huggie-earrings",
-        "release_at_local": "2026-12-11T19:00:00-05:00",
-        "release_at_utc": "2026-12-12T00:00:00+00:00",
-        "series": "nature"
-      },
-      {
-        "concept": "nature_fact_story",
-        "date": "2026-12-12",
-        "hook": "In its whole life, one honeybee makes about a twelfth of a teaspoon of honey.",
-        "overdue": true,
-        "post_id": "ig-nature-48-honeybee-charm-gold-huggie-earrings",
-        "product": "honeybee-charm-gold-huggie-earrings",
-        "release_at_local": "2026-12-12T19:00:00-05:00",
-        "release_at_utc": "2026-12-13T00:00:00+00:00",
-        "series": "nature"
-      },
-      {
-        "concept": "nature_fact_story",
-        "date": "2026-12-13",
-        "hook": "Adult cats rarely meow at each other. They save it for talking to us.",
-        "overdue": true,
-        "post_id": "ig-nature-49-wonder-kitty-ring",
-        "product": "wonder-kitty-ring",
-        "release_at_local": "2026-12-13T19:00:00-05:00",
-        "release_at_utc": "2026-12-14T00:00:00+00:00",
-        "series": "nature"
-      },
-      {
-        "concept": "nature_fact_story",
-        "date": "2026-12-14",
-        "hook": "The color on a butterfly's wings comes from thousands of tiny scales.",
-        "overdue": true,
-        "post_id": "ig-nature-50-butterfly-choker-necklace",
-        "product": "butterfly-choker-necklace",
-        "release_at_local": "2026-12-14T19:00:00-05:00",
-        "release_at_utc": "2026-12-15T00:00:00+00:00",
-        "series": "nature"
-      },
-      {
-        "concept": "nature_fact_story",
-        "date": "2026-12-15",
-        "hook": "Many jasmine flowers save most of their scent for the night.",
-        "overdue": true,
-        "post_id": "ig-nature-51-silver-flower-ear-jacket-earrings",
-        "product": "silver-flower-ear-jacket-earrings",
-        "release_at_local": "2026-12-15T19:00:00-05:00",
-        "release_at_utc": "2026-12-16T00:00:00+00:00",
-        "series": "nature"
-      },
-      {
-        "concept": "nature_fact_story",
-        "date": "2026-12-16",
-        "hook": "Daisies grow in fields, lawns and roadsides almost everywhere people live.",
-        "overdue": true,
-        "post_id": "ig-nature-52-daisy-petal-ring",
-        "product": "daisy-petal-ring",
-        "release_at_local": "2026-12-16T19:00:00-05:00",
-        "release_at_utc": "2026-12-17T00:00:00+00:00",
-        "series": "nature"
-      },
-      {
-        "concept": "nature_fact_story",
         "date": "2026-12-17",
         "hook": "Cats purr when they're content, and also to calm themselves down.",
         "overdue": true,
@@ -208,14 +125,14 @@
         "series": "nature"
       }
     ],
-    "protected_start": "2026-12-14"
+    "protected_start": "2026-12-21"
   },
-  "end_date": "2026-12-27",
+  "end_date": "2027-01-03",
   "inputs_sha256": {
-    "ig_analytics.json": "837db637cf3735353e0fbffbba03805fdde3aed7ed5821c8757dc11ee8ff112c",
-    "ig_learning.json": "9945584fab1e428c81671fd71168f6ab8e1ec529604294a20330b3a932c681bd",
+    "ig_analytics.json": "bd89c064a839424026712f30e859bd4905ffdee3e248bef643f035fc1e8d2775",
+    "ig_learning.json": "9ebffeb2f75bdcecee6abcf59330baa7f71e1a3314c64c6f55fe083523307d9d",
     "ig_queue.csv": "756dd5c7bb57e8744f2eb0c5fefcead2b49f9d0f64c97760723308aa9906503d",
-    "ig_state.json": "20e9962d9465f81ef2c3d0a4c971fa25d246535b2fb888f5763e181cf5cd5db1"
+    "ig_state.json": "da5bce7a5396e8311974780cdeccd3160d9987e46c7c3c02e18c50f96a4c579a"
   },
   "mode": "deterministic_rules_only",
   "planner_version": 1,
@@ -234,9 +151,9 @@
           "CTA and offer",
           "posting-time window"
         ],
-        "reference_hook": "Studies show honeybees can learn to recognize human faces.",
-        "reference_permalink": "https://www.instagram.com/p/DfxNyArF43s/",
-        "reference_post_id": "ig-nature-18-golden-bee-huggie-earrings"
+        "reference_hook": "A honeybee beats its wings about 200 times a second. That's the buzz.",
+        "reference_permalink": "https://www.instagram.com/p/DgzlCLbF81o/",
+        "reference_post_id": "ig-nature-37-sterling-silver-honeybee-adjustable-ring"
       },
       "evaluation_rule": "Record counts at 72 hours for control and variant. Review direction only after three comparable posts per condition, each reaching at least 100 accounts, and at least 10 primary actions per condition for action metrics. These are planning guardrails, not statistical proof. If reach stays small, keep confidence low and revisit next week without increasing posting volume.",
       "evidence": {
@@ -246,12 +163,12 @@
         "mature_same_format_posts": 1,
         "observations": [
           {
-            "collected_at": "2026-12-20T18:31:07+00:00",
-            "post_id": "ig-nature-18-golden-bee-huggie-earrings",
-            "posted_at": "2026-11-15T16:31:18+00:00",
+            "collected_at": "2026-12-27T18:54:06+00:00",
+            "post_id": "ig-nature-37-sterling-silver-honeybee-adjustable-ring",
+            "posted_at": "2026-12-11T11:04:21+00:00",
             "profile_visits": 0,
-            "reach": 13,
-            "views": 28
+            "reach": 5,
+            "views": 10
           }
         ],
         "posts_with_at_least_100_reach": 0,
@@ -260,9 +177,9 @@
         "product_posts": 1
       },
       "format": "IMAGE",
-      "hook": "Notice the small details in these earrings.",
+      "hook": "Notice the small details in this ring.",
       "hypothesis": "With the other elements fixed, test whether a detail-led opening gives viewers a reason to visit the profile.",
-      "id": "test-2026-12-21-01",
+      "id": "test-2026-12-28-01",
       "objective": "Product consideration",
       "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
       "primary_success_metric": {
@@ -273,10 +190,10 @@
         "name": "profile_visits_per_reached_account",
         "raw_count": "profile_visits"
       },
-      "product": "golden-bee-huggie-earrings",
-      "product_name": "Golden Bee Huggie Earrings",
+      "product": "sterling-silver-honeybee-adjustable-ring",
+      "product_name": "Sterling Silver Honeybee Adjustable Ring",
       "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
-      "review_date": "2026-12-21",
+      "review_date": "2026-12-28",
       "schedule_check": {
         "protected_concept_collision": false,
         "protected_hook_collision": false,
@@ -299,9 +216,9 @@
           "CTA and offer",
           "posting-time window"
         ],
-        "reference_hook": "The moon drifts about 3.8 centimeters farther from Earth every year.",
-        "reference_permalink": "https://www.instagram.com/p/DfibE3omG3w/",
-        "reference_post_id": "ig-nature-13-celestial-sun-and-moon-ring"
+        "reference_hook": "A chickadee can remember thousands of spots where it hid seeds for winter.",
+        "reference_permalink": "https://www.instagram.com/p/Dgj1H9rGtAt/",
+        "reference_post_id": "ig-nature-32-silver-feather-drop-earrings-media-recovery"
       },
       "evaluation_rule": "Record counts at 72 hours for control and variant. Review direction only after three comparable posts per condition, each reaching at least 100 accounts, and at least 10 primary actions per condition for action metrics. These are planning guardrails, not statistical proof. If reach stays small, keep confidence low and revisit next week without increasing posting volume.",
       "evidence": {
@@ -311,12 +228,12 @@
         "mature_same_format_posts": 1,
         "observations": [
           {
-            "collected_at": "2026-12-20T18:31:07+00:00",
+            "collected_at": "2026-12-27T18:54:06+00:00",
             "comments": 0,
-            "post_id": "ig-nature-13-celestial-sun-and-moon-ring",
-            "posted_at": "2026-11-09T22:38:52+00:00",
-            "reach": 9,
-            "views": 20
+            "post_id": "ig-nature-32-silver-feather-drop-earrings-media-recovery",
+            "posted_at": "2026-12-05T08:17:07+00:00",
+            "reach": 8,
+            "views": 10
           }
         ],
         "posts_with_at_least_100_reach": 0,
@@ -324,10 +241,10 @@
         "primary_actions_in_sufficient_posts": 0,
         "product_posts": 1
       },
-      "format": "CAROUSEL",
-      "hook": "How would you style this ring?",
+      "format": "IMAGE",
+      "hook": "How would you style these earrings?",
       "hypothesis": "With the other elements fixed, test whether a specific styling question invites useful comments.",
-      "id": "test-2026-12-21-02",
+      "id": "test-2026-12-28-02",
       "objective": "Learn styling preferences",
       "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
       "primary_success_metric": {
@@ -338,10 +255,10 @@
         "name": "comments_per_reached_account",
         "raw_count": "comments"
       },
-      "product": "celestial-sun-and-moon-ring",
-      "product_name": "Celestial Sun And Moon Ring",
+      "product": "silver-feather-drop-earrings",
+      "product_name": "Silver Feather Drop Earrings",
       "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
-      "review_date": "2026-12-22",
+      "review_date": "2026-12-29",
       "schedule_check": {
         "protected_concept_collision": false,
         "protected_hook_collision": false,
@@ -364,9 +281,9 @@
           "CTA and offer",
           "posting-time window"
         ],
-        "reference_hook": "Raindrops aren't shaped like tears. Small ones are round, and larger ones flatten out as they fall.",
-        "reference_permalink": "https://www.instagram.com/p/Df5ZyfhDUpL/",
-        "reference_post_id": "ig-nature-21-raindrop-earrings"
+        "reference_hook": "The harvest mouse weighs about as much as a sugar cube, light enough to climb a single stalk of wheat.",
+        "reference_permalink": "https://www.instagram.com/p/DfaYGLBDI22/",
+        "reference_post_id": "ig-nature-10-silver-mouse-ring"
       },
       "evaluation_rule": "Record counts at 72 hours for control and variant. Review direction only after three comparable posts per condition, each reaching at least 100 accounts, and at least 10 primary actions per condition for action metrics. These are planning guardrails, not statistical proof. If reach stays small, keep confidence low and revisit next week without increasing posting volume.",
       "evidence": {
@@ -376,12 +293,12 @@
         "mature_same_format_posts": 1,
         "observations": [
           {
-            "collected_at": "2026-12-20T18:31:07+00:00",
-            "post_id": "ig-nature-21-raindrop-earrings",
-            "posted_at": "2026-11-18T20:50:11+00:00",
-            "reach": 7,
+            "collected_at": "2026-12-27T18:54:06+00:00",
+            "post_id": "ig-nature-10-silver-mouse-ring",
+            "posted_at": "2026-11-06T19:38:54+00:00",
+            "reach": 10,
             "shares": 0,
-            "views": 14
+            "views": 20
           }
         ],
         "posts_with_at_least_100_reach": 0,
@@ -390,9 +307,9 @@
         "product_posts": 1
       },
       "format": "IMAGE",
-      "hook": "Know someone who would love these earrings?",
+      "hook": "Know someone who would love this ring?",
       "hypothesis": "With the other elements fixed, test whether a gift-recipient opening gives viewers a reason to share the design.",
-      "id": "test-2026-12-21-03",
+      "id": "test-2026-12-28-03",
       "objective": "Relevant sharing",
       "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
       "primary_success_metric": {
@@ -403,10 +320,10 @@
         "name": "shares_per_reached_account",
         "raw_count": "shares"
       },
-      "product": "raindrop-earrings",
-      "product_name": "Raindrop Earrings",
+      "product": "silver-mouse-ring",
+      "product_name": "Silver Mouse Ring",
       "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
-      "review_date": "2026-12-23",
+      "review_date": "2026-12-30",
       "schedule_check": {
         "protected_concept_collision": false,
         "protected_hook_collision": false,
@@ -429,9 +346,9 @@
           "CTA and offer",
           "posting-time window"
         ],
-        "reference_hook": "Cats can't taste sweetness. They're drawn to fish for the protein, not the flavor.",
-        "reference_permalink": "https://www.instagram.com/p/Dfu2GECCSE4/",
-        "reference_post_id": "ig-nature-17-silver-cat-earrings"
+        "reference_hook": "Butterflies taste with their feet. Sensors on their legs tell them when they've landed on the right plant.",
+        "reference_permalink": "https://www.instagram.com/p/Dfl5Cv8lhCC/",
+        "reference_post_id": "ig-nature-14-blue-butterfly-hoop-earrings"
       },
       "evaluation_rule": "Record counts at 72 hours for control and variant. Review direction only after three comparable posts per condition, each reaching at least 100 accounts, and at least 10 primary actions per condition for action metrics. These are planning guardrails, not statistical proof. If reach stays small, keep confidence low and revisit next week without increasing posting volume.",
       "evidence": {
@@ -441,23 +358,23 @@
         "mature_same_format_posts": 1,
         "observations": [
           {
-            "collected_at": "2026-12-20T18:31:07+00:00",
-            "post_id": "ig-nature-17-silver-cat-earrings",
-            "posted_at": "2026-11-14T18:25:51+00:00",
-            "reach": 13,
+            "collected_at": "2026-12-27T18:54:06+00:00",
+            "post_id": "ig-nature-14-blue-butterfly-hoop-earrings",
+            "posted_at": "2026-11-11T06:58:27+00:00",
+            "reach": 10,
             "saved": 0,
-            "views": 27
+            "views": 21
           }
         ],
         "posts_with_at_least_100_reach": 0,
         "posts_with_required_counts": 1,
         "primary_actions_in_sufficient_posts": 0,
-        "product_posts": 1
+        "product_posts": 2
       },
-      "format": "CAROUSEL",
+      "format": "IMAGE",
       "hook": "Try these earrings with a simple white tee.",
       "hypothesis": "With the other elements fixed, test whether a practical styling opening gives viewers a reason to save the post.",
-      "id": "test-2026-12-21-04",
+      "id": "test-2026-12-28-04",
       "objective": "Useful styling content",
       "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
       "primary_success_metric": {
@@ -468,10 +385,10 @@
         "name": "saved_per_reached_account",
         "raw_count": "saved"
       },
-      "product": "silver-cat-earrings",
-      "product_name": "Silver Cat Earrings",
+      "product": "blue-butterfly-hoop-earrings",
+      "product_name": "Blue Butterfly Hoop Earrings",
       "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
-      "review_date": "2026-12-24",
+      "review_date": "2026-12-31",
       "schedule_check": {
         "protected_concept_collision": false,
         "protected_hook_collision": false,
@@ -483,136 +400,6 @@
     {
       "confidence_level": "low",
       "content_angle": "design_story",
-      "control": {
-        "change_only": "opening_caption_line",
-        "comparison_limit": "Historical lifetime counts are context only. A matched-age control is required for evaluation.",
-        "hold_constant": [
-          "product and variant",
-          "exact images and their order",
-          "format",
-          "caption after first line",
-          "CTA and offer",
-          "posting-time window"
-        ],
-        "reference_hook": "Cats sleep between 12 and 16 hours a day, ideally somewhere warm.",
-        "reference_permalink": "https://www.instagram.com/p/Df-iJeJFzKs/",
-        "reference_post_id": "ig-nature-23-flower-kitty-earrings"
-      },
-      "evaluation_rule": "Record counts at 72 hours for control and variant. Review direction only after three comparable posts per condition, each reaching at least 100 accounts, and at least 10 primary actions per condition for action metrics. These are planning guardrails, not statistical proof. If reach stays small, keep confidence low and revisit next week without increasing posting volume.",
-      "evidence": {
-        "assessment": "Promising signal, needs another test.",
-        "basis": "Distinct published media, latest snapshot only; daily history is not extra samples.",
-        "confidence_level": "low",
-        "mature_same_format_posts": 1,
-        "observations": [
-          {
-            "collected_at": "2026-12-20T18:31:07+00:00",
-            "post_id": "ig-nature-23-flower-kitty-earrings",
-            "posted_at": "2026-11-20T20:39:23+00:00",
-            "profile_visits": 2,
-            "reach": 9,
-            "views": 24
-          }
-        ],
-        "posts_with_at_least_100_reach": 0,
-        "posts_with_required_counts": 1,
-        "primary_actions_in_sufficient_posts": 0,
-        "product_posts": 1
-      },
-      "format": "IMAGE",
-      "hook": "The shape that makes these earrings stand out.",
-      "hypothesis": "With the other elements fixed, test whether an opening about the visible design encourages profile visits.",
-      "id": "test-2026-12-21-05",
-      "objective": "Product consideration",
-      "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
-      "primary_success_metric": {
-        "definition": "profile_visits / reach, accompanied by both raw counts",
-        "denominator": "reach",
-        "evaluation_age_hours": 72,
-        "missing_data": "Unknown; do not replace missing counts with zero or substitute views for reach.",
-        "name": "profile_visits_per_reached_account",
-        "raw_count": "profile_visits"
-      },
-      "product": "flower-kitty-earrings",
-      "product_name": "Flower Kitty Earrings",
-      "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
-      "review_date": "2026-12-25",
-      "schedule_check": {
-        "protected_concept_collision": false,
-        "protected_hook_collision": false,
-        "protected_product_collision": false
-      },
-      "status": "recommendation_only_requires_review",
-      "test_type": "controlled_follow_up"
-    },
-    {
-      "confidence_level": "low",
-      "content_angle": "detail_question",
-      "control": {
-        "change_only": "opening_caption_line",
-        "comparison_limit": "Historical lifetime counts are context only. A matched-age control is required for evaluation.",
-        "hold_constant": [
-          "product and variant",
-          "exact images and their order",
-          "format",
-          "caption after first line",
-          "CTA and offer",
-          "posting-time window"
-        ],
-        "reference_hook": "Cherry blossoms usually last about a week on the branch, which is why people plan whole trips around them.",
-        "reference_permalink": "https://www.instagram.com/p/DfcwZjRjbGa/",
-        "reference_post_id": "ig-nature-11-crystal-blossom-pendant-necklace"
-      },
-      "evaluation_rule": "Record counts at 72 hours for control and variant. Review direction only after three comparable posts per condition, each reaching at least 100 accounts, and at least 10 primary actions per condition for action metrics. These are planning guardrails, not statistical proof. If reach stays small, keep confidence low and revisit next week without increasing posting volume.",
-      "evidence": {
-        "assessment": "Promising signal, needs another test.",
-        "basis": "Distinct published media, latest snapshot only; daily history is not extra samples.",
-        "confidence_level": "low",
-        "mature_same_format_posts": 1,
-        "observations": [
-          {
-            "collected_at": "2026-12-20T18:31:07+00:00",
-            "comments": 1,
-            "post_id": "ig-nature-11-crystal-blossom-pendant-necklace",
-            "posted_at": "2026-11-07T17:49:44+00:00",
-            "reach": 9,
-            "views": 14
-          }
-        ],
-        "posts_with_at_least_100_reach": 0,
-        "posts_with_required_counts": 1,
-        "primary_actions_in_sufficient_posts": 0,
-        "product_posts": 2
-      },
-      "format": "IMAGE",
-      "hook": "What catches your eye first in this necklace?",
-      "hypothesis": "With the other elements fixed, test whether an observation question starts relevant discussion about the piece.",
-      "id": "test-2026-12-21-06",
-      "objective": "Learn design preferences",
-      "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
-      "primary_success_metric": {
-        "definition": "comments / reach, accompanied by both raw counts",
-        "denominator": "reach",
-        "evaluation_age_hours": 72,
-        "missing_data": "Unknown; do not replace missing counts with zero or substitute views for reach.",
-        "name": "comments_per_reached_account",
-        "raw_count": "comments"
-      },
-      "product": "crystal-blossom-pendant-necklace",
-      "product_name": "Crystal Blossom Pendant Necklace",
-      "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
-      "review_date": "2026-12-26",
-      "schedule_check": {
-        "protected_concept_collision": false,
-        "protected_hook_collision": false,
-        "protected_product_collision": false
-      },
-      "status": "recommendation_only_requires_review",
-      "test_type": "controlled_follow_up"
-    },
-    {
-      "confidence_level": "low",
-      "content_angle": "everyday_styling",
       "control": {
         "change_only": "opening_caption_line",
         "comparison_limit": "Historical lifetime counts are context only. A matched-age control is required for evaluation.",
@@ -636,7 +423,7 @@
         "mature_same_format_posts": 1,
         "observations": [
           {
-            "collected_at": "2026-12-20T18:31:07+00:00",
+            "collected_at": "2026-12-27T18:54:06+00:00",
             "post_id": "ig-nature-33-sun-moon-layered-necklace",
             "posted_at": "2026-12-06T08:00:34+00:00",
             "profile_visits": 0,
@@ -650,9 +437,9 @@
         "product_posts": 2
       },
       "format": "IMAGE",
-      "hook": "Picture this necklace with your everyday outfit.",
-      "hypothesis": "With the other elements fixed, test whether an everyday styling opening helps viewers imagine wearing the piece.",
-      "id": "test-2026-12-21-07",
+      "hook": "The shape that makes this necklace stand out.",
+      "hypothesis": "With the other elements fixed, test whether an opening about the visible design encourages profile visits.",
+      "id": "test-2026-12-28-05",
       "objective": "Product consideration",
       "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
       "primary_success_metric": {
@@ -666,7 +453,137 @@
       "product": "sun-moon-layered-necklace",
       "product_name": "Sun Moon Layered Necklace",
       "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
-      "review_date": "2026-12-27",
+      "review_date": "2027-01-01",
+      "schedule_check": {
+        "protected_concept_collision": false,
+        "protected_hook_collision": false,
+        "protected_product_collision": false
+      },
+      "status": "recommendation_only_requires_review",
+      "test_type": "controlled_follow_up"
+    },
+    {
+      "confidence_level": "low",
+      "content_angle": "detail_question",
+      "control": {
+        "change_only": "opening_caption_line",
+        "comparison_limit": "Historical lifetime counts are context only. A matched-age control is required for evaluation.",
+        "hold_constant": [
+          "product and variant",
+          "exact images and their order",
+          "format",
+          "caption after first line",
+          "CTA and offer",
+          "posting-time window"
+        ],
+        "reference_hook": "Ferns are older than the dinosaurs. They first appeared more than 350 million years ago.",
+        "reference_permalink": "https://www.instagram.com/p/DgNneWJDdvZ/",
+        "reference_post_id": "ig-nature-28-silver-leaf-ring"
+      },
+      "evaluation_rule": "Record counts at 72 hours for control and variant. Review direction only after three comparable posts per condition, each reaching at least 100 accounts, and at least 10 primary actions per condition for action metrics. These are planning guardrails, not statistical proof. If reach stays small, keep confidence low and revisit next week without increasing posting volume.",
+      "evidence": {
+        "assessment": "Promising signal, needs another test.",
+        "basis": "Distinct published media, latest snapshot only; daily history is not extra samples.",
+        "confidence_level": "low",
+        "mature_same_format_posts": 1,
+        "observations": [
+          {
+            "collected_at": "2026-12-27T18:54:06+00:00",
+            "comments": 1,
+            "post_id": "ig-nature-28-silver-leaf-ring",
+            "posted_at": "2026-11-26T17:14:32+00:00",
+            "reach": 11,
+            "views": 20
+          }
+        ],
+        "posts_with_at_least_100_reach": 0,
+        "posts_with_required_counts": 1,
+        "primary_actions_in_sufficient_posts": 0,
+        "product_posts": 1
+      },
+      "format": "IMAGE",
+      "hook": "What catches your eye first in this ring?",
+      "hypothesis": "With the other elements fixed, test whether an observation question starts relevant discussion about the piece.",
+      "id": "test-2026-12-28-06",
+      "objective": "Learn design preferences",
+      "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
+      "primary_success_metric": {
+        "definition": "comments / reach, accompanied by both raw counts",
+        "denominator": "reach",
+        "evaluation_age_hours": 72,
+        "missing_data": "Unknown; do not replace missing counts with zero or substitute views for reach.",
+        "name": "comments_per_reached_account",
+        "raw_count": "comments"
+      },
+      "product": "silver-leaf-ring",
+      "product_name": "Silver Leaf Ring",
+      "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
+      "review_date": "2027-01-02",
+      "schedule_check": {
+        "protected_concept_collision": false,
+        "protected_hook_collision": false,
+        "protected_product_collision": false
+      },
+      "status": "recommendation_only_requires_review",
+      "test_type": "controlled_follow_up"
+    },
+    {
+      "confidence_level": "low",
+      "content_angle": "everyday_styling",
+      "control": {
+        "change_only": "opening_caption_line",
+        "comparison_limit": "Historical lifetime counts are context only. A matched-age control is required for evaluation.",
+        "hold_constant": [
+          "product and variant",
+          "exact images and their order",
+          "format",
+          "caption after first line",
+          "CTA and offer",
+          "posting-time window"
+        ],
+        "reference_hook": "Cherry blossoms usually last about a week on the branch, which is why people plan whole trips around them.",
+        "reference_permalink": "https://www.instagram.com/p/DfcwZjRjbGa/",
+        "reference_post_id": "ig-nature-11-crystal-blossom-pendant-necklace"
+      },
+      "evaluation_rule": "Record counts at 72 hours for control and variant. Review direction only after three comparable posts per condition, each reaching at least 100 accounts, and at least 10 primary actions per condition for action metrics. These are planning guardrails, not statistical proof. If reach stays small, keep confidence low and revisit next week without increasing posting volume.",
+      "evidence": {
+        "assessment": "No positive signal for this metric yet; needs a test, not a rejection.",
+        "basis": "Distinct published media, latest snapshot only; daily history is not extra samples.",
+        "confidence_level": "low",
+        "mature_same_format_posts": 1,
+        "observations": [
+          {
+            "collected_at": "2026-12-27T18:54:06+00:00",
+            "post_id": "ig-nature-11-crystal-blossom-pendant-necklace",
+            "posted_at": "2026-11-07T17:49:44+00:00",
+            "profile_visits": 0,
+            "reach": 9,
+            "views": 14
+          }
+        ],
+        "posts_with_at_least_100_reach": 0,
+        "posts_with_required_counts": 1,
+        "primary_actions_in_sufficient_posts": 0,
+        "product_posts": 2
+      },
+      "format": "IMAGE",
+      "hook": "Picture this necklace with your everyday outfit.",
+      "hypothesis": "With the other elements fixed, test whether an everyday styling opening helps viewers imagine wearing the piece.",
+      "id": "test-2026-12-28-07",
+      "objective": "Product consideration",
+      "placement": "Editorial review backlog. Do not add to or replace the daily Nature Series automatically.",
+      "primary_success_metric": {
+        "definition": "profile_visits / reach, accompanied by both raw counts",
+        "denominator": "reach",
+        "evaluation_age_hours": 72,
+        "missing_data": "Unknown; do not replace missing counts with zero or substitute views for reach.",
+        "name": "profile_visits_per_reached_account",
+        "raw_count": "profile_visits"
+      },
+      "product": "crystal-blossom-pendant-necklace",
+      "product_name": "Crystal Blossom Pendant Necklace",
+      "production_brief": "Reuse the reference post's exact approved media and caption after the first line. Change only the opening line; verify assets before approval.",
+      "review_date": "2027-01-03",
       "schedule_check": {
         "protected_concept_collision": false,
         "protected_hook_collision": false,
@@ -690,7 +607,7 @@
     "recommendation_only": true
   },
   "schema_version": 1,
-  "start_date": "2026-12-21",
+  "start_date": "2026-12-28",
   "timezone": "America/New_York",
   "warnings": []
 }
