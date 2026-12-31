@@ -10,20 +10,20 @@
   "median_reach_or_views": 8.0
  },
  "data_notes": {
-  "collected_at": "2026-12-30T20:48:29+00:00",
+  "collected_at": "2026-12-31T20:56:37+00:00",
   "insights_permission_notes": [],
   "posts_collected": 67,
   "posts_skipped": 0
  },
- "generated_at": "2026-12-30T20:51:24+00:00",
+ "generated_at": "2026-12-31T20:59:36+00:00",
  "groups": {
   "format": {
    "FEED": {
     "avg_interaction_rate": 0.40767975384615385,
-    "avg_reach": 7.7846153846153845,
+    "avg_reach": 7.8,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0021978,
-    "avg_views": 16.892307692307693,
+    "avg_views": 16.93846153846154,
     "n": 65
    },
    "REELS": {
@@ -126,10 +126,10 @@
    },
    "12:00 UTC": {
     "avg_interaction_rate": 0.2272725,
-    "avg_reach": 6.5,
+    "avg_reach": 7.0,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 12.0,
+    "avg_views": 13.5,
     "n": 2
    },
    "13:00 UTC": {
@@ -216,10 +216,10 @@
   "series": {
    "nature": {
     "avg_interaction_rate": 0.3932161132075472,
-    "avg_reach": 7.867924528301887,
+    "avg_reach": 7.886792452830188,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.002695415094339623,
-    "avg_views": 15.943396226415095,
+    "avg_views": 16.0,
     "n": 53
    },
    "product": {
@@ -242,10 +242,10 @@
    },
    "Monday": {
     "avg_interaction_rate": 0.3218009,
-    "avg_reach": 8.1,
+    "avg_reach": 8.2,
     "avg_save_rate": 0.0,
     "avg_share_rate": 0.0,
-    "avg_views": 16.0,
+    "avg_views": 16.3,
     "n": 10
    },
    "Saturday": {
